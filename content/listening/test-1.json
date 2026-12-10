@@ -1,0 +1,498 @@
+{
+ "title": "Listening Test 1",
+ "topic": "Co-working desk · community garden · urban heat",
+ "minutes": 30,
+ "sections": [
+  {
+   "title": "Part 1: Booking a co-working desk",
+   "text": "Narrator: You will hear a woman phoning to ask about a shared office space.\nReceptionist: Good morning, Harbour Desk, how can I help?\nCaller: Hi, I'd like to ask about renting a desk. I work from home and the power keeps cutting out.\nReceptionist: You're not the only one. Can I take your name first?\nCaller: It's Hira Siddiqui. That's S, I, D, D, I, Q, U, I.\nReceptionist: Thank you. And what sort of work do you do?\nCaller: I'm a translator, mostly legal documents.\nReceptionist: Lovely. We have two options. A flexible desk, where you sit wherever there's space, is 9000 rupees a month. A fixed desk of your own is 14000.\nCaller: I think the flexible one would do. What's included?\nReceptionist: Internet, backup power, and tea. Printing is charged separately.\nCaller: And meeting rooms?\nReceptionist: Members get 6 hours a month free.\nCaller: What time do you open?\nReceptionist: We open at 8 in the morning. We used to close at 8 in the evening, but now we stay open until 10.\nCaller: Great. Where exactly are you?\nReceptionist: On the third floor of the Crescent building, directly opposite the library.\nCaller: Is there parking?\nReceptionist: There's space for motorbikes in the basement. Cars have to use the street.\nCaller: I come by motorbike, so that's fine. Could I try it for a day?\nReceptionist: Of course. We offer a free trial day. Would Monday suit you?\nCaller: Monday's difficult. Could we say Thursday?\nReceptionist: Thursday it is. Please bring your identity card with you, and a laptop charger, as we don't lend them.\nCaller: How did people usually hear about you? I saw a poster.\nReceptionist: Mostly from friends, actually, but I'll note down poster for you.",
+   "groups": [
+    {
+     "type": "gap",
+     "instructions": "Complete the notes. Write ONE WORD AND/OR A NUMBER.",
+     "questions": [
+      {
+       "n": 1,
+       "text": "Caller's surname: ______",
+       "answer": [
+        "Siddiqui"
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Occupation: ______",
+       "answer": [
+        "translator"
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Flexible desk per month: ______ rupees",
+       "answer": [
+        "9000",
+        "9,000"
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Not included in the price: ______",
+       "answer": [
+        "printing"
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Free meeting room hours per month: ______",
+       "answer": [
+        "6",
+        "six"
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Closing time: ______ pm",
+       "answer": [
+        "10",
+        "ten"
+       ]
+      },
+      {
+       "n": 7,
+       "text": "Building is opposite the ______",
+       "answer": [
+        "library"
+       ]
+      },
+      {
+       "n": 8,
+       "text": "Parking in the basement is for ______",
+       "answer": [
+        "motorbikes"
+       ]
+      },
+      {
+       "n": 9,
+       "text": "Trial day: ______",
+       "answer": [
+        "Thursday"
+       ]
+      },
+      {
+       "n": 10,
+       "text": "Bring identity card and a laptop ______",
+       "answer": [
+        "charger"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2: Volunteer induction at a community garden",
+   "text": "Narrator: You will hear a coordinator speaking to new volunteers at a community garden.\nCoordinator: Welcome, everyone. This land was a car park until five years ago, though many people assume it was always a park. Our main aim today isn't to sell vegetables, and we're not a training college. We exist so that neighbours have a green place to meet, and the food is a bonus.\nCoordinator: We ask volunteers to come at least twice a month. Weekly is wonderful, but we know people are busy.\nCoordinator: The biggest challenge this year has not been pests or money. It has been water, because the supply to our street is irregular.\nCoordinator: That's why our next project is a tank to collect rainwater from the school roof next door.\nCoordinator: Now, let me tell you who does what. Farah looks after the seedlings, so ask her before you plant anything. Bilal is in charge of tools, and he's the one who repairs them too. Mrs Dias runs the compost area. Kamran organises our school visits. And Nadia handles the money, so give her any receipts.\nCoordinator: Finally, wear closed shoes, and please sign the book when you arrive.",
+   "groups": [
+    {
+     "type": "mcq",
+     "instructions": "Choose the correct letter.",
+     "questions": [
+      {
+       "n": 11,
+       "text": "Before it was a garden, the land was",
+       "answer": "B",
+       "options": [
+        {
+         "key": "A",
+         "text": "a park."
+        },
+        {
+         "key": "B",
+         "text": "a car park."
+        },
+        {
+         "key": "C",
+         "text": "a school field."
+        }
+       ]
+      },
+      {
+       "n": 12,
+       "text": "The main purpose of the garden is to",
+       "answer": "C",
+       "options": [
+        {
+         "key": "A",
+         "text": "sell vegetables."
+        },
+        {
+         "key": "B",
+         "text": "train gardeners."
+        },
+        {
+         "key": "C",
+         "text": "give neighbours a place to meet."
+        }
+       ]
+      },
+      {
+       "n": 13,
+       "text": "Volunteers are asked to attend at least",
+       "answer": "A",
+       "options": [
+        {
+         "key": "A",
+         "text": "twice a month."
+        },
+        {
+         "key": "B",
+         "text": "once a week."
+        },
+        {
+         "key": "C",
+         "text": "once a month."
+        }
+       ]
+      },
+      {
+       "n": 14,
+       "text": "This year's biggest challenge has been",
+       "answer": "C",
+       "options": [
+        {
+         "key": "A",
+         "text": "pests."
+        },
+        {
+         "key": "B",
+         "text": "money."
+        },
+        {
+         "key": "C",
+         "text": "water."
+        }
+       ]
+      },
+      {
+       "n": 15,
+       "text": "The next project is",
+       "answer": "B",
+       "options": [
+        {
+         "key": "A",
+         "text": "a new greenhouse."
+        },
+        {
+         "key": "B",
+         "text": "a rainwater tank."
+        },
+        {
+         "key": "C",
+         "text": "a roof garden on the school."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "matching",
+     "instructions": "What is each person responsible for? Choose A to F.",
+     "questions": [
+      {
+       "n": 16,
+       "text": "Farah",
+       "answer": "C"
+      },
+      {
+       "n": 17,
+       "text": "Bilal",
+       "answer": "E"
+      },
+      {
+       "n": 18,
+       "text": "Mrs Dias",
+       "answer": "A"
+      },
+      {
+       "n": 19,
+       "text": "Kamran",
+       "answer": "F"
+      },
+      {
+       "n": 20,
+       "text": "Nadia",
+       "answer": "B"
+      }
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "compost"
+      },
+      {
+       "key": "B",
+       "text": "finances"
+      },
+      {
+       "key": "C",
+       "text": "young plants"
+      },
+      {
+       "key": "D",
+       "text": "publicity"
+      },
+      {
+       "key": "E",
+       "text": "equipment"
+      },
+      {
+       "key": "F",
+       "text": "visits from schools"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3: Planning a research project",
+   "text": "Narrator: You will hear two students, Omar and Leena, discussing a project about load shedding and small shops.\nOmar: So, our topic is how power cuts affect small shops. I was thinking of an online survey.\nLeena: I doubt shopkeepers would fill it in. Face to face interviews would get far better answers.\nOmar: Fair enough. How many? Fifty?\nLeena: We'd never transcribe fifty. Our tutor suggested fifteen, and I think that's right.\nOmar: Which area? The wholesale market is interesting.\nLeena: It is, but it's too noisy to record. Let's use the streets near campus, since we can go back easily if we need to.\nOmar: What worries you most?\nLeena: Honestly, that people won't want to talk about their earnings.\nOmar: Then we ask about hours of business lost instead of money.\nLeena: Good idea. What did you think of the article on generators?\nOmar: The data was useful, but it was nearly ten years old, so I wouldn't rely on it.\nLeena: Agreed. Now, the report. I'll write the method section.\nOmar: And I'll do the literature review. We can write the conclusion together.\nLeena: We should also include a chart showing the times of day when cuts happen.\nOmar: And photographs?\nLeena: No, we'd need written permission for those.\nOmar: Right. The deadline is the twelfth of May.\nLeena: So let's finish interviews by the end of March. First, though, we must get ethics approval. Without that we can't start.\nOmar: I'll send the form tonight.",
+   "groups": [
+    {
+     "type": "mcq",
+     "instructions": "Choose the correct letter.",
+     "questions": [
+      {
+       "n": 21,
+       "text": "What data collection method do they choose?",
+       "answer": "B",
+       "options": [
+        {
+         "key": "A",
+         "text": "an online survey"
+        },
+        {
+         "key": "B",
+         "text": "face to face interviews"
+        },
+        {
+         "key": "C",
+         "text": "observation"
+        }
+       ]
+      },
+      {
+       "n": 22,
+       "text": "How many shopkeepers will they include?",
+       "answer": "A",
+       "options": [
+        {
+         "key": "A",
+         "text": "15"
+        },
+        {
+         "key": "B",
+         "text": "30"
+        },
+        {
+         "key": "C",
+         "text": "50"
+        }
+       ]
+      },
+      {
+       "n": 23,
+       "text": "They choose the streets near campus because",
+       "answer": "C",
+       "options": [
+        {
+         "key": "A",
+         "text": "they are quiet at all hours."
+        },
+        {
+         "key": "B",
+         "text": "the tutor works there."
+        },
+        {
+         "key": "C",
+         "text": "it is easy to return."
+        }
+       ]
+      },
+      {
+       "n": 24,
+       "text": "Leena is most worried that shopkeepers will",
+       "answer": "A",
+       "options": [
+        {
+         "key": "A",
+         "text": "avoid discussing earnings."
+        },
+        {
+         "key": "B",
+         "text": "refuse to be recorded."
+        },
+        {
+         "key": "C",
+         "text": "close early."
+        }
+       ]
+      },
+      {
+       "n": 25,
+       "text": "Omar thinks the article on generators was",
+       "answer": "C",
+       "options": [
+        {
+         "key": "A",
+         "text": "badly written."
+        },
+        {
+         "key": "B",
+         "text": "about the wrong country."
+        },
+        {
+         "key": "C",
+         "text": "out of date."
+        }
+       ]
+      },
+      {
+       "n": 26,
+       "text": "Who will write the literature review?",
+       "answer": "B",
+       "options": [
+        {
+         "key": "A",
+         "text": "Leena"
+        },
+        {
+         "key": "B",
+         "text": "Omar"
+        },
+        {
+         "key": "C",
+         "text": "both of them"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "instructions": "Complete the notes. Write ONE WORD AND/OR A NUMBER.",
+     "questions": [
+      {
+       "n": 27,
+       "text": "Include a ______ showing when power cuts happen.",
+       "answer": [
+        "chart"
+       ]
+      },
+      {
+       "n": 28,
+       "text": "Photographs would require written ______.",
+       "answer": [
+        "permission"
+       ]
+      },
+      {
+       "n": 29,
+       "text": "Finish interviews by the end of ______.",
+       "answer": [
+        "March"
+       ]
+      },
+      {
+       "n": 30,
+       "text": "Before starting they need ______ approval.",
+       "answer": [
+        "ethics"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 4: Lecture on urban heat",
+   "text": "Narrator: You will hear part of a lecture about heat in cities.\nLecturer: Today I want to look at why cities are warmer than the countryside around them, an effect known as the urban heat island. The difference is usually greatest not at midday but at night.\nLecturer: The first cause is materials. Dark surfaces such as asphalt absorb sunlight during the day and release it slowly after sunset. The second is the loss of vegetation. Trees cool the air in two ways: they give shade, and they release moisture through their leaves. When we replace them with buildings, we lose both.\nLecturer: Third, there is the shape of the city. Tall buildings along narrow streets form what planners call canyons, which trap heat and block the wind. And fourth, there is waste heat from vehicles and, increasingly, from air conditioners. This creates an awkward cycle: the hotter it gets, the more cooling we use, and the more heat we push outside.\nLecturer: The consequences are serious. Health is the most obvious, particularly for the elderly. Demand for electricity rises sharply, which can lead to failures in the grid just when people need it most. Water quality also suffers, because rain running off hot pavements warms rivers and harms fish.\nLecturer: What can be done? Painting roofs white is perhaps the cheapest measure, since it reflects sunlight. Planting trees helps, though it takes years to give results and requires water. Some cities are testing porous pavements, which hold rain and cool as it evaporates. Planners can also protect corridors that let sea breezes move inland, something particularly relevant to coastal cities.\nLecturer: One warning. These measures are often introduced first in wealthy districts, while the hottest neighbourhoods tend to be the poorest. Any serious policy should therefore begin with a map of where the need is greatest.",
+   "groups": [
+    {
+     "type": "gap",
+     "instructions": "Complete the notes. Write ONE WORD AND/OR A NUMBER.",
+     "questions": [
+      {
+       "n": 31,
+       "text": "The temperature difference is usually greatest at ______.",
+       "answer": [
+        "night"
+       ]
+      },
+      {
+       "n": 32,
+       "text": "Dark surfaces such as ______ store heat.",
+       "answer": [
+        "asphalt"
+       ]
+      },
+      {
+       "n": 33,
+       "text": "Trees cool by giving shade and releasing ______.",
+       "answer": [
+        "moisture"
+       ]
+      },
+      {
+       "n": 34,
+       "text": "Narrow streets with tall buildings are called ______.",
+       "answer": [
+        "canyons"
+       ]
+      },
+      {
+       "n": 35,
+       "text": "Waste heat comes from vehicles and air ______.",
+       "answer": [
+        "conditioners"
+       ]
+      },
+      {
+       "n": 36,
+       "text": "The health risk is greatest for the ______.",
+       "answer": [
+        "elderly"
+       ]
+      },
+      {
+       "n": 37,
+       "text": "Warm runoff harms ______ in rivers.",
+       "answer": [
+        "fish"
+       ]
+      },
+      {
+       "n": 38,
+       "text": "Perhaps the cheapest measure is painting ______ white.",
+       "answer": [
+        "roofs"
+       ]
+      },
+      {
+       "n": 39,
+       "text": "Coastal cities can protect routes for sea ______.",
+       "answer": [
+        "breezes"
+       ]
+      },
+      {
+       "n": 40,
+       "text": "Policy should begin with a ______ of need.",
+       "answer": [
+        "map"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

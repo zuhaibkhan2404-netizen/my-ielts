@@ -1,0 +1,45 @@
+{
+ "title": "Writing Test 5",
+ "topic": "Water consumption · environmental responsibility",
+ "task1": {
+  "prompt": "The chart below (illustrative data) shows water consumption by sector in three cities. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "chart": {
+   "title": "Water use by sector",
+   "unit": "million litres per day",
+   "labels": [
+    "City A",
+    "City B",
+    "City C"
+   ],
+   "series": [
+    {
+     "name": "Households",
+     "values": [
+      410,
+      220,
+      150
+     ]
+    },
+    {
+     "name": "Industry",
+     "values": [
+      180,
+      340,
+      90
+     ]
+    },
+    {
+     "name": "Public services",
+     "values": [
+      70,
+      60,
+      40
+     ]
+    }
+   ]
+  }
+ },
+ "task2": {
+  "prompt": "Some people say individuals can do little to protect the environment and that only governments and large companies can make a difference. To what extent do you agree?"
+ }
+}

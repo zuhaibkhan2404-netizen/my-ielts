@@ -1,0 +1,500 @@
+{
+ "title": "Listening Test 2",
+ "topic": "Solar panels · science centre · sleep and memory",
+ "minutes": 30,
+ "sections": [
+  {
+   "title": "Part 1: Arranging a solar panel visit",
+   "text": "Narrator: You will hear a man calling a company about solar panels.\nAgent: Hello, Brightline Solar. How may I help you?\nCaller: I'd like someone to look at my roof. My electricity bills are far too high.\nAgent: Certainly. Your name, please?\nCaller: Danish Qureshi. Q, U, R, E, S, H, I.\nAgent: And which area are you in?\nCaller: Gulshan, block 7.\nAgent: Is it a house or a flat?\nCaller: A house. We have the top floor and the roof.\nAgent: What kind of roof is it?\nCaller: It's flat, made of concrete.\nAgent: That's ideal. Roughly what is your monthly bill?\nCaller: Last month it was 32000 rupees, though in winter it's much lower.\nAgent: Which appliances use the most?\nCaller: We have two air conditioners, and a water pump.\nAgent: Is anything shading the roof?\nCaller: There's a large tree on the east side.\nAgent: Our engineer will check that. Are you interested in a battery as well?\nCaller: Not yet, it's too expensive. Maybe later.\nAgent: Fine. The site visit costs 2500 rupees, which is taken off your final price if you go ahead.\nCaller: That seems reasonable. When can you come?\nAgent: Our engineer, Sana, is free on Wednesday or Saturday.\nCaller: Saturday, please, in the morning.\nAgent: Ten o'clock?\nCaller: Could it be eleven? I have to take my daughter to class.\nAgent: Eleven is fine. Please have a recent bill ready for her to see.",
+   "groups": [
+    {
+     "type": "gap",
+     "instructions": "Complete the notes. Write ONE WORD AND/OR A NUMBER.",
+     "questions": [
+      {
+       "n": 1,
+       "text": "Surname: ______",
+       "answer": [
+        "Qureshi"
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Area: Gulshan, block ______",
+       "answer": [
+        "7",
+        "seven"
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Roof: flat, made of ______",
+       "answer": [
+        "concrete"
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Last monthly bill: ______ rupees",
+       "answer": [
+        "32000",
+        "32,000"
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Heavy users: two air conditioners and a water ______",
+       "answer": [
+        "pump"
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Shade from a ______ on the east side",
+       "answer": [
+        "tree"
+       ]
+      },
+      {
+       "n": 7,
+       "text": "Not wanted yet: a ______",
+       "answer": [
+        "battery"
+       ]
+      },
+      {
+       "n": 8,
+       "text": "Visit fee: ______ rupees",
+       "answer": [
+        "2500",
+        "2,500"
+       ]
+      },
+      {
+       "n": 9,
+       "text": "Day of visit: ______",
+       "answer": [
+        "Saturday"
+       ]
+      },
+      {
+       "n": 10,
+       "text": "Time: ______ am",
+       "answer": [
+        "11",
+        "eleven"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2: A guide at a science centre",
+   "text": "Narrator: You will hear a guide welcoming visitors to a science centre.\nGuide: Good morning. Before you set off, a few things. The centre opened twelve years ago in what used to be a textile mill, and you can still see the old chimney from the courtyard.\nGuide: Your ticket covers all the galleries, but the planetarium show needs a separate token, which you can collect free from this desk. The most popular attraction with children is not the dinosaur model, as you might expect, but the water table.\nGuide: Photography is welcome, as long as you switch off your flash. Lunch can be eaten in the courtyard only. And this month's special exhibition is about the history of radio.\nGuide: Now, where things are. Our electricity demonstrations take place in Room 1. The robotics workshop is in the basement. If you're interested in space, go to the dome. The human body gallery is on the first floor. And the quiet room, for anyone who needs a break from the noise, is next to the library.",
+   "groups": [
+    {
+     "type": "mcq",
+     "instructions": "Choose the correct letter.",
+     "questions": [
+      {
+       "n": 11,
+       "text": "The building was once",
+       "answer": "A",
+       "options": [
+        {
+         "key": "A",
+         "text": "a textile mill."
+        },
+        {
+         "key": "B",
+         "text": "a school."
+        },
+        {
+         "key": "C",
+         "text": "a power station."
+        }
+       ]
+      },
+      {
+       "n": 12,
+       "text": "To see the planetarium show you must",
+       "answer": "C",
+       "options": [
+        {
+         "key": "A",
+         "text": "buy a second ticket."
+        },
+        {
+         "key": "B",
+         "text": "book online."
+        },
+        {
+         "key": "C",
+         "text": "collect a free token."
+        }
+       ]
+      },
+      {
+       "n": 13,
+       "text": "The most popular attraction with children is",
+       "answer": "B",
+       "options": [
+        {
+         "key": "A",
+         "text": "the dinosaur model."
+        },
+        {
+         "key": "B",
+         "text": "the water table."
+        },
+        {
+         "key": "C",
+         "text": "the planetarium."
+        }
+       ]
+      },
+      {
+       "n": 14,
+       "text": "Visitors taking photographs should",
+       "answer": "C",
+       "options": [
+        {
+         "key": "A",
+         "text": "ask permission first."
+        },
+        {
+         "key": "B",
+         "text": "pay a small fee."
+        },
+        {
+         "key": "C",
+         "text": "turn off the flash."
+        }
+       ]
+      },
+      {
+       "n": 15,
+       "text": "This month's special exhibition is about",
+       "answer": "B",
+       "options": [
+        {
+         "key": "A",
+         "text": "flight."
+        },
+        {
+         "key": "B",
+         "text": "radio."
+        },
+        {
+         "key": "C",
+         "text": "oceans."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "matching",
+     "instructions": "Where is each activity? Choose A to F.",
+     "questions": [
+      {
+       "n": 16,
+       "text": "electricity demonstrations",
+       "answer": "B"
+      },
+      {
+       "n": 17,
+       "text": "robotics workshop",
+       "answer": "D"
+      },
+      {
+       "n": 18,
+       "text": "space",
+       "answer": "A"
+      },
+      {
+       "n": 19,
+       "text": "human body",
+       "answer": "F"
+      },
+      {
+       "n": 20,
+       "text": "quiet room",
+       "answer": "E"
+      }
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "the dome"
+      },
+      {
+       "key": "B",
+       "text": "Room 1"
+      },
+      {
+       "key": "C",
+       "text": "the courtyard"
+      },
+      {
+       "key": "D",
+       "text": "the basement"
+      },
+      {
+       "key": "E",
+       "text": "beside the library"
+      },
+      {
+       "key": "F",
+       "text": "the first floor"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3: Feedback on a presentation",
+   "text": "Narrator: You will hear two students, Ali and Maya, reviewing a presentation they gave.\nMaya: Well, we got through it. How did you feel?\nAli: Better than I expected, though I spoke too fast at the start.\nMaya: You did a bit. The tutor's main comment, though, was about the slides. Too much text.\nAli: I agree. People were reading instead of listening.\nMaya: What did you think worked best?\nAli: The demonstration with the small motor. Everyone woke up.\nMaya: Yes. The weakest part for me was the ending. We just stopped.\nAli: Next time we need a clear summary. What about timing?\nMaya: We had fifteen minutes and used eighteen.\nAli: That's why there was no time for questions.\nMaya: Exactly, and the tutor said questions carry marks.\nAli: So what do we change? I'd cut the history section.\nMaya: Completely? I'd just shorten it.\nAli: All right, shorten it. And replace the table of figures with a graph.\nMaya: Good. I'll also bring a printed handout so people can check the numbers later.\nAli: We should rehearse in front of someone. My flatmate might help.\nMaya: Is he an engineer?\nAli: No, he studies law, which is useful. If he understands it, anyone will.\nMaya: I'll book the seminar room for Friday.",
+   "groups": [
+    {
+     "type": "mcq",
+     "instructions": "Choose the correct letter.",
+     "questions": [
+      {
+       "n": 21,
+       "text": "Ali's criticism of himself is that he",
+       "answer": "A",
+       "options": [
+        {
+         "key": "A",
+         "text": "spoke too quickly."
+        },
+        {
+         "key": "B",
+         "text": "forgot his notes."
+        },
+        {
+         "key": "C",
+         "text": "looked at the screen."
+        }
+       ]
+      },
+      {
+       "n": 22,
+       "text": "The tutor's main comment concerned",
+       "answer": "C",
+       "options": [
+        {
+         "key": "A",
+         "text": "their voices."
+        },
+        {
+         "key": "B",
+         "text": "their research."
+        },
+        {
+         "key": "C",
+         "text": "the amount of text on slides."
+        }
+       ]
+      },
+      {
+       "n": 23,
+       "text": "Ali thinks the best part was",
+       "answer": "B",
+       "options": [
+        {
+         "key": "A",
+         "text": "the introduction."
+        },
+        {
+         "key": "B",
+         "text": "the demonstration."
+        },
+        {
+         "key": "C",
+         "text": "the history section."
+        }
+       ]
+      },
+      {
+       "n": 24,
+       "text": "Maya thinks the weakest part was",
+       "answer": "C",
+       "options": [
+        {
+         "key": "A",
+         "text": "the data."
+        },
+        {
+         "key": "B",
+         "text": "the opening."
+        },
+        {
+         "key": "C",
+         "text": "the ending."
+        }
+       ]
+      },
+      {
+       "n": 25,
+       "text": "The presentation lasted",
+       "answer": "B",
+       "options": [
+        {
+         "key": "A",
+         "text": "15 minutes."
+        },
+        {
+         "key": "B",
+         "text": "18 minutes."
+        },
+        {
+         "key": "C",
+         "text": "20 minutes."
+        }
+       ]
+      },
+      {
+       "n": 26,
+       "text": "They agree that the history section should be",
+       "answer": "A",
+       "options": [
+        {
+         "key": "A",
+         "text": "made shorter."
+        },
+        {
+         "key": "B",
+         "text": "removed."
+        },
+        {
+         "key": "C",
+         "text": "moved to the end."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "instructions": "Complete the notes. Write ONE WORD AND/OR A NUMBER.",
+     "questions": [
+      {
+       "n": 27,
+       "text": "Replace the table with a ______.",
+       "answer": [
+        "graph"
+       ]
+      },
+      {
+       "n": 28,
+       "text": "Maya will bring a printed ______.",
+       "answer": [
+        "handout"
+       ]
+      },
+      {
+       "n": 29,
+       "text": "Ali's flatmate studies ______.",
+       "answer": [
+        "law"
+       ]
+      },
+      {
+       "n": 30,
+       "text": "Maya will book the room for ______.",
+       "answer": [
+        "Friday"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 4: Lecture on sleep and memory",
+   "text": "Narrator: You will hear part of a psychology lecture about sleep and memory.\nLecturer: Students often treat sleep as time lost from study. The evidence suggests the opposite. Sleep is when much of the day's learning is made secure, a process psychologists call consolidation.\nLecturer: During the day, new information is held temporarily in a structure called the hippocampus. During deep sleep, patterns of activity are replayed, and memories are gradually transferred to the outer layer of the brain, the cortex.\nLecturer: Different stages seem to help different kinds of learning. Deep sleep is particularly linked to facts, while the dreaming stage has been associated with emotions and with creative problem solving. Physical skills, such as playing an instrument, also improve after a night's rest.\nLecturer: What happens without sleep? Attention suffers first. Mood becomes unstable, and people judge their own performance badly, often believing they are doing well when they are not.\nLecturer: What about naps? A short nap of around twenty minutes can restore alertness. Longer naps may leave you feeling heavy and confused for a while.\nLecturer: My advice for exam season is simple. Spread study over several days instead of one long night. Keep a regular bedtime. Reduce bright screens in the hour before bed, and be careful with caffeine after the middle of the afternoon.",
+   "groups": [
+    {
+     "type": "gap",
+     "instructions": "Complete the notes. Write ONE WORD AND/OR A NUMBER.",
+     "questions": [
+      {
+       "n": 31,
+       "text": "Securing new learning is called ______.",
+       "answer": [
+        "consolidation"
+       ]
+      },
+      {
+       "n": 32,
+       "text": "New information is first held in the ______.",
+       "answer": [
+        "hippocampus"
+       ]
+      },
+      {
+       "n": 33,
+       "text": "It is later moved to the ______.",
+       "answer": [
+        "cortex"
+       ]
+      },
+      {
+       "n": 34,
+       "text": "Deep sleep is linked to remembering ______.",
+       "answer": [
+        "facts"
+       ]
+      },
+      {
+       "n": 35,
+       "text": "The dreaming stage is associated with creative problem ______.",
+       "answer": [
+        "solving"
+       ]
+      },
+      {
+       "n": 36,
+       "text": "Without sleep, ______ suffers first.",
+       "answer": [
+        "attention"
+       ]
+      },
+      {
+       "n": 37,
+       "text": "A nap of about ______ minutes restores alertness.",
+       "answer": [
+        "20",
+        "twenty"
+       ]
+      },
+      {
+       "n": 38,
+       "text": "Spread study over several ______.",
+       "answer": [
+        "days"
+       ]
+      },
+      {
+       "n": 39,
+       "text": "Keep a regular ______.",
+       "answer": [
+        "bedtime"
+       ]
+      },
+      {
+       "n": 40,
+       "text": "Take care with ______ later in the day.",
+       "answer": [
+        "caffeine"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

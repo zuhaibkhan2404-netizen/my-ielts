@@ -1,0 +1,24 @@
+{
+ "title": "Speaking Test 6",
+ "topic": "Free time · a place to relax",
+ "part1": [
+  "What do you do in your free time?",
+  "Do you have enough free time?",
+  "Do you prefer indoor or outdoor activities?",
+  "Would you like to try a new hobby?"
+ ],
+ "part2": {
+  "cue": "Describe a place where you like to relax.",
+  "points": [
+   "where it is",
+   "how often you go there",
+   "what you do there",
+   "and explain why it helps you relax"
+  ]
+ },
+ "part3": [
+  "Why do many adults find it hard to relax?",
+  "Do cities have enough public parks?",
+  "Is leisure time more important than income?"
+ ]
+}

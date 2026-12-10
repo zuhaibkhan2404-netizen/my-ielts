@@ -1,0 +1,503 @@
+{
+ "title": "Reading Test 1",
+ "topic": "Stepwells · battery ageing · navigation",
+ "minutes": 60,
+ "sections": [
+  {
+   "title": "The stepwells of South Asia",
+   "text": "A. Across the dry western regions of South Asia, communities once dug deep into the ground to reach water that disappeared from the surface for much of the year. The structures they built, known as stepwells, were more than holes with a bucket on a rope. Long flights of stone steps led down to the water, so that people could collect it by hand whatever its level. When the monsoon arrived, the well filled and the lower steps vanished; as the dry months passed, they slowly reappeared.\n\nB. The earliest stepwells were plain, but over several centuries they became elaborate. Builders added covered galleries on several floors, supported by carved pillars. Many of the finest examples were paid for by royal women or wealthy merchants, who regarded the provision of water as an act of charity that would be remembered. A well placed on a trade route offered travellers and their animals a place to rest.\n\nC. The design solved practical problems. Because most of the structure lay below ground, the air at the bottom could be several degrees cooler than the air in the street. People gathered there in the afternoons to talk, and women, who usually carried the water, found in the stepwell a rare public space of their own. Some wells also contained small shrines, and ceremonies were held beside the water.\n\nD. During the nineteenth century, many stepwells fell out of use. Colonial administrators considered standing water a source of disease and encouraged pipes and pumps instead. Later, the spread of electric pumps allowed farmers to draw huge quantities of groundwater, and the water table dropped far below the bottom steps. Abandoned wells filled with rubbish, and some were simply built over.\n\nE. Interest has returned in recent decades. Conservation groups have cleared debris and repaired stonework, and several restored wells now hold water again after the surrounding drains were reopened. Engineers have pointed out that the structures can help rainwater to soak back into the ground, which is valuable in cities where wells are running dry.\n\nF. Restoration is not simple, however. A well cannot be treated as an isolated monument: if the land around it is covered in concrete, little rain will reach it. Maintenance also requires someone to take responsibility year after year. Where local residents have been involved from the start, restored wells have generally stayed clean; where work was done by outside contractors alone, rubbish has often returned.",
+   "groups": [
+    {
+     "type": "matching",
+     "instructions": "Which paragraph contains the following information? Choose the correct letter.",
+     "questions": [
+      {
+       "n": 1,
+       "text": "a reason why some wealthy people funded wells",
+       "answer": "B"
+      },
+      {
+       "n": 2,
+       "text": "an explanation of why water levels fell beyond reach",
+       "answer": "D"
+      },
+      {
+       "n": 3,
+       "text": "a comparison of outcomes depending on who did the repairs",
+       "answer": "F"
+      },
+      {
+       "n": 4,
+       "text": "a description of how the visible steps changed with the seasons",
+       "answer": "A"
+      },
+      {
+       "n": 5,
+       "text": "a social benefit for a particular group",
+       "answer": "C"
+      }
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "Paragraph A"
+      },
+      {
+       "key": "B",
+       "text": "Paragraph B"
+      },
+      {
+       "key": "C",
+       "text": "Paragraph C"
+      },
+      {
+       "key": "D",
+       "text": "Paragraph D"
+      },
+      {
+       "key": "E",
+       "text": "Paragraph E"
+      },
+      {
+       "key": "F",
+       "text": "Paragraph F"
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instructions": "Do the statements agree with the information in the text? Choose TRUE, FALSE or NOT GIVEN.",
+     "questions": [
+      {
+       "n": 6,
+       "text": "Stepwells allowed people to reach water at different levels.",
+       "answer": "TRUE"
+      },
+      {
+       "n": 7,
+       "text": "The first stepwells were highly decorated.",
+       "answer": "FALSE"
+      },
+      {
+       "n": 8,
+       "text": "Royal women paid for more stepwells than merchants did.",
+       "answer": "NOT GIVEN"
+      },
+      {
+       "n": 9,
+       "text": "Colonial officials worried that the wells could spread illness.",
+       "answer": "TRUE"
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "instructions": "Complete each sentence. Write ONE WORD ONLY from the text.",
+     "questions": [
+      {
+       "n": 10,
+       "text": "Upper floors of later wells had galleries held up by carved ______.",
+       "answer": [
+        "pillars"
+       ]
+      },
+      {
+       "n": 11,
+       "text": "The air at the bottom of a well was ______ than at street level.",
+       "answer": [
+        "cooler"
+       ]
+      },
+      {
+       "n": 12,
+       "text": "Electric pumps let farmers remove large amounts of ______.",
+       "answer": [
+        "groundwater"
+       ]
+      },
+      {
+       "n": 13,
+       "text": "Covering nearby land in ______ stops rain reaching a well.",
+       "answer": [
+        "concrete"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Why batteries age",
+   "text": "A. Almost everyone who owns a phone has noticed that, after two or three years, it no longer lasts the day. The battery has not leaked or broken. It has simply lost some of its capacity, the amount of charge it can store. Understanding why this happens has become more important now that the same kind of lithium-ion battery powers electric motorbikes, cars and equipment that stores solar energy.\n\nB. A lithium-ion cell contains two electrodes separated by a liquid called an electrolyte. During charging, lithium ions travel from the positive electrode to the negative one, which is usually made of graphite, and settle between its layers. During use, they travel back. If every ion completed every journey, the cell would last indefinitely. In practice, some are lost along the way.\n\nC. The main culprit is a thin film that forms on the surface of the graphite. It appears during the very first charge, when the electrolyte reacts with the electrode. This film is useful, because it prevents further violent reaction, but it also traps lithium. Over hundreds of cycles it slowly thickens, locking away more ions and making it harder for the rest to pass through.\n\nD. Conditions of use affect the speed of this process. Heat accelerates the chemical reactions, so a battery kept in a hot car or charged under a pillow ages faster. Remaining at a full charge for long periods also places stress on the positive electrode. Cold brings a different danger: if a cell is charged quickly at low temperatures, lithium may be deposited as metal on the surface of the graphite instead of slipping inside it. These deposits are permanent and, in extreme cases, can cause a short circuit.\n\nE. Manufacturers have responded in several ways. Many devices now delay the final part of an overnight charge until shortly before the owner usually wakes. Electric vehicles often include cooling systems and keep a reserve at the top and bottom of the battery that the driver cannot use. Researchers are also testing additives for the electrolyte that produce a thinner, more stable film.\n\nF. For ordinary users, the advice is modest. It is not necessary to drain a battery completely before recharging; in fact, shallow cycles cause less wear than deep ones. Avoiding high temperatures matters far more than the choice of charging cable. Ageing cannot be stopped, but it can be slowed considerably.",
+   "groups": [
+    {
+     "type": "matching",
+     "instructions": "Choose the correct heading for paragraphs B to F.",
+     "questions": [
+      {
+       "n": 14,
+       "text": "Paragraph B",
+       "answer": "ii"
+      },
+      {
+       "n": 15,
+       "text": "Paragraph C",
+       "answer": "v"
+      },
+      {
+       "n": 16,
+       "text": "Paragraph D",
+       "answer": "i"
+      },
+      {
+       "n": 17,
+       "text": "Paragraph E",
+       "answer": "vi"
+      },
+      {
+       "n": 18,
+       "text": "Paragraph F",
+       "answer": "iii"
+      }
+     ],
+     "options": [
+      {
+       "key": "i",
+       "text": "Conditions that speed up damage"
+      },
+      {
+       "key": "ii",
+       "text": "How a cell normally works"
+      },
+      {
+       "key": "iii",
+       "text": "Practical guidance for owners"
+      },
+      {
+       "key": "iv",
+       "text": "The cost of replacing batteries"
+      },
+      {
+       "key": "v",
+       "text": "A helpful layer with a drawback"
+      },
+      {
+       "key": "vi",
+       "text": "Solutions from industry and science"
+      },
+      {
+       "key": "vii",
+       "text": "Recycling old cells"
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instructions": "Choose the correct letter.",
+     "questions": [
+      {
+       "n": 19,
+       "text": "The writer says battery ageing matters more now because",
+       "answer": "B",
+       "options": [
+        {
+         "key": "A",
+         "text": "phones are used for longer each day."
+        },
+        {
+         "key": "B",
+         "text": "the same technology is used in many larger applications."
+        },
+        {
+         "key": "C",
+         "text": "batteries have started to leak."
+        },
+        {
+         "key": "D",
+         "text": "solar panels are becoming cheaper."
+        }
+       ]
+      },
+      {
+       "n": 20,
+       "text": "The film on the graphite",
+       "answer": "C",
+       "options": [
+        {
+         "key": "A",
+         "text": "forms only after hundreds of cycles."
+        },
+        {
+         "key": "B",
+         "text": "has no useful function."
+        },
+        {
+         "key": "C",
+         "text": "protects the electrode but captures lithium."
+        },
+        {
+         "key": "D",
+         "text": "is removed by fast charging."
+        }
+       ]
+      },
+      {
+       "n": 21,
+       "text": "Charging quickly in cold conditions can",
+       "answer": "A",
+       "options": [
+        {
+         "key": "A",
+         "text": "leave metallic lithium on the electrode."
+        },
+        {
+         "key": "B",
+         "text": "make the electrolyte freeze solid."
+        },
+        {
+         "key": "C",
+         "text": "increase capacity for a short time."
+        },
+        {
+         "key": "D",
+         "text": "thin the protective film."
+        }
+       ]
+      },
+      {
+       "n": 22,
+       "text": "According to the writer, which has the greatest effect on battery life for users?",
+       "answer": "D",
+       "options": [
+        {
+         "key": "A",
+         "text": "the brand of charging cable"
+        },
+        {
+         "key": "B",
+         "text": "draining the battery fully"
+        },
+        {
+         "key": "C",
+         "text": "charging only during the day"
+        },
+        {
+         "key": "D",
+         "text": "keeping the battery away from heat"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "instructions": "Complete each sentence. Write ONE WORD ONLY from the text.",
+     "questions": [
+      {
+       "n": 23,
+       "text": "The negative electrode is normally made of ______.",
+       "answer": [
+        "graphite"
+       ]
+      },
+      {
+       "n": 24,
+       "text": "______ speeds up the reactions that age a battery.",
+       "answer": [
+        "heat"
+       ]
+      },
+      {
+       "n": 25,
+       "text": "Electric vehicles keep a ______ of charge that drivers cannot access.",
+       "answer": [
+        "reserve"
+       ]
+      },
+      {
+       "n": 26,
+       "text": "Researchers are testing ______ to make the film more stable.",
+       "answer": [
+        "additives"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The value of getting lost",
+   "text": "Satellite navigation has removed a once common experience. A driver in an unfamiliar city, or a visitor on foot among narrow lanes, can now follow a blue line to any address without ever forming a picture of the place. I do not wish to argue that this is a disaster. The technology has spared people a great deal of anxiety, and for a delivery rider on a deadline it is plainly a gift. But I think we have been too quick to assume that nothing was lost along with the inconvenience.\n\nResearch on spatial memory suggests that people who find their own way tend to build a mental map, a sense of how places relate to one another, whereas those who obey turn-by-turn instructions remember a sequence of actions or very little at all. Some studies of London taxi drivers, who were required to memorise thousands of streets, found that a region of the brain associated with navigation was larger in experienced drivers than in other people. It would be a mistake to conclude that using a phone shrinks anyone's brain; the evidence does not show that. What it does indicate is that navigation is a skill, and skills that are never exercised are unlikely to develop.\n\nThere is also a less measurable cost. To be mildly lost is to pay attention. One notices the smell of a bakery, the name painted over a shutter, the direction of the afternoon sun. A person following instructions has no reason to notice any of these things. Some critics reply that this is nostalgia, and that travellers with paper maps spent their time staring at the paper. There is some truth in this. Yet a paper map shows the whole district at once and asks the reader to locate himself within it, while a phone places the user permanently at the centre and rotates the world around him.\n\nWhat should be done? Banning the technology would be absurd, and few people would obey. A more sensible approach is to use it differently. Many applications allow the map to be fixed with north at the top, which encourages users to think about orientation. One can study a route before leaving and consult the screen only when in doubt. Schools could teach map reading as a practical activity out of doors instead of a worksheet exercise. None of this requires anyone to suffer. It simply requires us to decide, now and then, that arriving quickly is not the only purpose of a journey.",
+   "groups": [
+    {
+     "type": "ynng",
+     "instructions": "Do the statements agree with the writer's views? Choose YES, NO or NOT GIVEN.",
+     "questions": [
+      {
+       "n": 27,
+       "text": "Satellite navigation has on balance been a disaster.",
+       "answer": "NO"
+      },
+      {
+       "n": 28,
+       "text": "The technology is clearly useful for people working to deadlines.",
+       "answer": "YES"
+      },
+      {
+       "n": 29,
+       "text": "Using a phone to navigate has been shown to shrink part of the brain.",
+       "answer": "NO"
+      },
+      {
+       "n": 30,
+       "text": "Taxi drivers enjoy their work less since navigation apps appeared.",
+       "answer": "NOT GIVEN"
+      },
+      {
+       "n": 31,
+       "text": "Complaints about losing attention contain no truth at all.",
+       "answer": "NO"
+      },
+      {
+       "n": 32,
+       "text": "Banning navigation apps would be a foolish response.",
+       "answer": "YES"
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instructions": "Choose the correct letter.",
+     "questions": [
+      {
+       "n": 33,
+       "text": "People who follow turn-by-turn instructions tend to",
+       "answer": "C",
+       "options": [
+        {
+         "key": "A",
+         "text": "build detailed mental maps."
+        },
+        {
+         "key": "B",
+         "text": "travel more slowly."
+        },
+        {
+         "key": "C",
+         "text": "remember actions or very little."
+        },
+        {
+         "key": "D",
+         "text": "avoid unfamiliar places."
+        }
+       ]
+      },
+      {
+       "n": 34,
+       "text": "The writer uses the bakery and the shutter to show",
+       "answer": "A",
+       "options": [
+        {
+         "key": "A",
+         "text": "what attention to surroundings can include."
+        },
+        {
+         "key": "B",
+         "text": "how shops depend on lost visitors."
+        },
+        {
+         "key": "C",
+         "text": "why maps should show businesses."
+        },
+        {
+         "key": "D",
+         "text": "that cities all look alike."
+        }
+       ]
+      },
+      {
+       "n": 35,
+       "text": "What is the key difference between paper maps and phones, according to the writer?",
+       "answer": "B",
+       "options": [
+        {
+         "key": "A",
+         "text": "Paper maps are more accurate."
+        },
+        {
+         "key": "B",
+         "text": "Paper maps make readers locate themselves within a wider area."
+        },
+        {
+         "key": "C",
+         "text": "Phones show a larger district."
+        },
+        {
+         "key": "D",
+         "text": "Phones are harder to read in sunlight."
+        }
+       ]
+      },
+      {
+       "n": 36,
+       "text": "The writer's main purpose is to",
+       "answer": "D",
+       "options": [
+        {
+         "key": "A",
+         "text": "advertise a better application."
+        },
+        {
+         "key": "B",
+         "text": "describe the history of mapping."
+        },
+        {
+         "key": "C",
+         "text": "argue that technology should be rejected."
+        },
+        {
+         "key": "D",
+         "text": "encourage more thoughtful use of navigation tools."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "instructions": "Complete each sentence. Write ONE WORD ONLY from the text.",
+     "questions": [
+      {
+       "n": 37,
+       "text": "Finding your own way helps to create a mental ______.",
+       "answer": [
+        "map"
+       ]
+      },
+      {
+       "n": 38,
+       "text": "The writer calls navigation a ______.",
+       "answer": [
+        "skill"
+       ]
+      },
+      {
+       "n": 39,
+       "text": "Fixing the map with ______ at the top helps users think about orientation.",
+       "answer": [
+        "north"
+       ]
+      },
+      {
+       "n": 40,
+       "text": "Map reading could be taught outdoors instead of on a ______.",
+       "answer": [
+        "worksheet"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

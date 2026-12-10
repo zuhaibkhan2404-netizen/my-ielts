@@ -1,0 +1,24 @@
+{
+ "title": "Speaking Test 3",
+ "topic": "Food · a memorable journey",
+ "part1": [
+  "What food do you enjoy most?",
+  "Do you like cooking?",
+  "Do people in your country eat out often?",
+  "Has your diet changed since childhood?"
+ ],
+ "part2": {
+  "cue": "Describe a journey you remember well.",
+  "points": [
+   "where you went",
+   "how you travelled",
+   "who you were with",
+   "and explain why you remember it"
+  ]
+ },
+ "part3": [
+  "How can cities reduce traffic problems?",
+  "Why do people enjoy travelling to unfamiliar places?",
+  "How might transport change in the next thirty years?"
+ ]
+}

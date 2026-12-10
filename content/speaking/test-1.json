@@ -1,0 +1,24 @@
+{
+ "title": "Speaking Test 1",
+ "topic": "Home city · a useful skill",
+ "part1": [
+  "Where do you live at the moment?",
+  "What do you like most about your area?",
+  "Has your neighbourhood changed in recent years?",
+  "Do you prefer mornings or evenings? Why?"
+ ],
+ "part2": {
+  "cue": "Describe a useful skill you learned.",
+  "points": [
+   "what the skill is",
+   "how you learned it",
+   "how long it took",
+   "and explain why it is useful to you"
+  ]
+ },
+ "part3": [
+  "Which skills are most important for young people today?",
+  "Should schools teach more practical skills?",
+  "How has technology changed the way people learn?"
+ ]
+}

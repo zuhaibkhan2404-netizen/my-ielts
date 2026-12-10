@@ -1,0 +1,43 @@
+{
+ "title": "Writing Test 1",
+ "topic": "Commuting in Karachi · public transport funding",
+ "task1": {
+  "prompt": "The chart below (illustrative data) shows how commuters in Karachi travelled to work in 2015 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "chart": {
+   "title": "Main mode of travel to work",
+   "unit": "% of commuters",
+   "labels": [
+    "Motorbike",
+    "Bus",
+    "Car",
+    "Ride-hailing",
+    "Walking"
+   ],
+   "series": [
+    {
+     "name": "2015",
+     "values": [
+      34,
+      31,
+      16,
+      3,
+      16
+     ]
+    },
+    {
+     "name": "2025",
+     "values": [
+      42,
+      19,
+      17,
+      12,
+      10
+     ]
+    }
+   ]
+  }
+ },
+ "task2": {
+  "prompt": "Some people believe governments should spend more on public transport than on building new roads. To what extent do you agree or disagree?"
+ }
+}

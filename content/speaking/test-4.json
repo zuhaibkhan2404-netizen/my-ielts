@@ -1,0 +1,24 @@
+{
+ "title": "Speaking Test 4",
+ "topic": "Weather · a person who helped you",
+ "part1": [
+  "What is the weather like where you live?",
+  "Which season do you like best?",
+  "Does the weather affect your mood?",
+  "Do you usually check the forecast?"
+ ],
+ "part2": {
+  "cue": "Describe a person who helped you at an important time.",
+  "points": [
+   "who the person is",
+   "what the situation was",
+   "what they did",
+   "and explain how you felt about their help"
+  ]
+ },
+ "part3": [
+  "Do people help strangers less than in the past?",
+  "Is volunteering something schools should require?",
+  "Should help for people in need come from families or governments?"
+ ]
+}

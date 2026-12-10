@@ -1,0 +1,40 @@
+{
+ "title": "Writing Test 8",
+ "topic": "Tourism arrivals · tourism and culture",
+ "task1": {
+  "prompt": "The chart below (illustrative data) shows visitor arrivals at four destinations in two years. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "chart": {
+   "title": "Visitor arrivals",
+   "unit": "thousands",
+   "labels": [
+    "Coast",
+    "Mountains",
+    "Historic city",
+    "Desert"
+   ],
+   "series": [
+    {
+     "name": "2016",
+     "values": [
+      520,
+      310,
+      640,
+      90
+     ]
+    },
+    {
+     "name": "2024",
+     "values": [
+      610,
+      780,
+      700,
+      160
+     ]
+    }
+   ]
+  }
+ },
+ "task2": {
+  "prompt": "International tourism brings money but can damage local culture. Discuss both sides and give your opinion."
+ }
+}

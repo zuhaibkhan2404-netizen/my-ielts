@@ -1,0 +1,43 @@
+{
+ "title": "Writing Test 4",
+ "topic": "University subjects · free higher education",
+ "task1": {
+  "prompt": "The chart below (illustrative data) shows the number of students enrolled in five subjects at one university. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "chart": {
+   "title": "University enrolment",
+   "unit": "students",
+   "labels": [
+    "Engineering",
+    "Business",
+    "Medicine",
+    "Computer Science",
+    "Arts"
+   ],
+   "series": [
+    {
+     "name": "2018",
+     "values": [
+      2400,
+      2100,
+      900,
+      1100,
+      700
+     ]
+    },
+    {
+     "name": "2025",
+     "values": [
+      2000,
+      1900,
+      1000,
+      2600,
+      500
+     ]
+    }
+   ]
+  }
+ },
+ "task2": {
+  "prompt": "Some people think university education should be free for everyone. Others think students should pay for it. Discuss both views and give your own opinion."
+ }
+}

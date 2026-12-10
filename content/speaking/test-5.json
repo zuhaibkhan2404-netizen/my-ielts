@@ -1,0 +1,24 @@
+{
+ "title": "Speaking Test 5",
+ "topic": "Reading · a business you admire",
+ "part1": [
+  "Do you enjoy reading?",
+  "What did you read as a child?",
+  "Do you prefer paper or screens?",
+  "Is there a book you would like to read soon?"
+ ],
+ "part2": {
+  "cue": "Describe a business that you admire.",
+  "points": [
+   "what the business does",
+   "how you know about it",
+   "what makes it successful",
+   "and explain why you admire it"
+  ]
+ },
+ "part3": [
+  "What makes someone a successful entrepreneur?",
+  "Are small businesses important to an economy?",
+  "Should companies be responsible for social problems?"
+ ]
+}

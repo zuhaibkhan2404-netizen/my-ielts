@@ -1,0 +1,24 @@
+{
+ "title": "Speaking Test 8",
+ "topic": "Music · an event you enjoyed",
+ "part1": [
+  "Do you like music?",
+  "When do you usually listen to it?",
+  "Did you learn an instrument at school?",
+  "Has your taste in music changed?"
+ ],
+ "part2": {
+  "cue": "Describe an event you attended and enjoyed.",
+  "points": [
+   "what the event was",
+   "where it took place",
+   "what happened",
+   "and explain why you enjoyed it"
+  ]
+ },
+ "part3": [
+  "Why are traditional festivals important?",
+  "Are large public events worth their cost?",
+  "Will online events replace live ones?"
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "title": "Writing Test 6",
+ "topic": "Online shopping · small businesses",
+ "task1": {
+  "prompt": "The chart below (illustrative data) shows the share of sales made online for five product types. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "chart": {
+   "title": "Online share of sales",
+   "unit": "% of total sales",
+   "labels": [
+    "Electronics",
+    "Clothing",
+    "Food",
+    "Books",
+    "Furniture"
+   ],
+   "series": [
+    {
+     "name": "2019",
+     "values": [
+      24,
+      14,
+      3,
+      38,
+      8
+     ]
+    },
+    {
+     "name": "2025",
+     "values": [
+      47,
+      36,
+      15,
+      58,
+      19
+     ]
+    }
+   ]
+  }
+ },
+ "task2": {
+  "prompt": "Online shopping is replacing shopping in local stores. What problems does this cause, and what can be done about them?"
+ }
+}

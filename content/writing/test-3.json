@@ -1,0 +1,40 @@
+{
+ "title": "Writing Test 3",
+ "topic": "Internet access by age · social media",
+ "task1": {
+  "prompt": "The chart below (illustrative data) shows the percentage of people in four age groups who used the internet daily in one country. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "chart": {
+   "title": "Daily internet use",
+   "unit": "% of age group",
+   "labels": [
+    "16-24",
+    "25-44",
+    "45-64",
+    "65+"
+   ],
+   "series": [
+    {
+     "name": "2012",
+     "values": [
+      78,
+      64,
+      38,
+      12
+     ]
+    },
+    {
+     "name": "2024",
+     "values": [
+      97,
+      93,
+      79,
+      51
+     ]
+    }
+   ]
+  }
+ },
+ "task2": {
+  "prompt": "Social media has changed the way people get their news. Is this a positive or negative development?"
+ }
+}

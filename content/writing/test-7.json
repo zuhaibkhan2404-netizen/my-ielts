@@ -1,0 +1,43 @@
+{
+ "title": "Writing Test 7",
+ "topic": "Working hours · four-day week",
+ "task1": {
+  "prompt": "The chart below (illustrative data) shows the average weekly working hours of full-time employees in five sectors. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "chart": {
+   "title": "Average weekly working hours",
+   "unit": "hours",
+   "labels": [
+    "Retail",
+    "Construction",
+    "Finance",
+    "Education",
+    "Health"
+   ],
+   "series": [
+    {
+     "name": "2005",
+     "values": [
+      46,
+      50,
+      47,
+      40,
+      45
+     ]
+    },
+    {
+     "name": "2025",
+     "values": [
+      43,
+      48,
+      45,
+      42,
+      49
+     ]
+    }
+   ]
+  }
+ },
+ "task2": {
+  "prompt": "Some companies are moving to a four-day working week. Do the advantages outweigh the disadvantages?"
+ }
+}

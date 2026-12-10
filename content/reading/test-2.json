@@ -1,0 +1,503 @@
+{
+ "title": "Reading Test 2",
+ "topic": "Mangroves · right to repair · expert intuition",
+ "minutes": 60,
+ "sections": [
+  {
+   "title": "Mangroves: the coast's quiet defenders",
+   "text": "A. Mangroves are trees that live where few others can, in the muddy zone between land and sea that floods with salt water twice a day. Seen from a boat, they form a dense green wall. At low tide, a tangle of roots is exposed, some arching out of the trunk like stilts and others poking upwards from the mud like pencils.\n\nB. These shapes answer a problem. Waterlogged mud contains very little oxygen, so the upright roots act as breathing tubes. Salt is a second difficulty. Some species block most of it at the root, while others take it in and then push it out through their leaves, where it can sometimes be seen as white crystals.\n\nC. Reproduction is equally unusual. In several species the seed begins to grow while still attached to the parent tree, producing a long green seedling. When it drops, it may plant itself in the mud below or float for weeks before settling somewhere distant.\n\nD. The value of mangrove forests is now widely recognised. Young fish and shrimp shelter among the roots, and many coastal fishing families depend on them. The trees reduce the height and force of waves, protecting villages during storms. They also store carbon, much of it in the soil, where it can remain for centuries.\n\nE. Despite this, large areas have been lost to shrimp ponds, port construction and the cutting of wood for fuel. Reduced river flow is another threat: when less fresh water reaches a delta, the water becomes too salty even for mangroves, and only the hardiest species survive.\n\nF. Replanting campaigns have had mixed results. Planting a single species in rows on open mudflats often fails, because the site was never suitable. Projects that first restore the natural flow of tides frequently find that seedlings arrive and establish themselves with little human help.",
+   "groups": [
+    {
+     "type": "matching",
+     "instructions": "Which paragraph contains the following information? Choose the correct letter.",
+     "questions": [
+      {
+       "n": 1,
+       "text": "a description of how young trees may travel",
+       "answer": "C"
+      },
+      {
+       "n": 2,
+       "text": "two methods of dealing with salt",
+       "answer": "B"
+      },
+      {
+       "n": 3,
+       "text": "a mistake sometimes made when replanting",
+       "answer": "F"
+      },
+      {
+       "n": 4,
+       "text": "the effect of less river water",
+       "answer": "E"
+      },
+      {
+       "n": 5,
+       "text": "benefits for people living on the coast",
+       "answer": "D"
+      }
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "Paragraph A"
+      },
+      {
+       "key": "B",
+       "text": "Paragraph B"
+      },
+      {
+       "key": "C",
+       "text": "Paragraph C"
+      },
+      {
+       "key": "D",
+       "text": "Paragraph D"
+      },
+      {
+       "key": "E",
+       "text": "Paragraph E"
+      },
+      {
+       "key": "F",
+       "text": "Paragraph F"
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instructions": "Do the statements agree with the information in the text? Choose TRUE, FALSE or NOT GIVEN.",
+     "questions": [
+      {
+       "n": 6,
+       "text": "Mangroves are flooded by salt water twice a day.",
+       "answer": "TRUE"
+      },
+      {
+       "n": 7,
+       "text": "Upright roots help the tree obtain oxygen.",
+       "answer": "TRUE"
+      },
+      {
+       "n": 8,
+       "text": "All mangrove species prevent salt from entering.",
+       "answer": "FALSE"
+      },
+      {
+       "n": 9,
+       "text": "Mangroves grow faster than inland forests.",
+       "answer": "NOT GIVEN"
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "instructions": "Complete each sentence. Write ONE WORD ONLY from the text.",
+     "questions": [
+      {
+       "n": 10,
+       "text": "Some leaves show salt in the form of white ______.",
+       "answer": [
+        "crystals"
+       ]
+      },
+      {
+       "n": 11,
+       "text": "Much of the carbon is held in the ______.",
+       "answer": [
+        "soil"
+       ]
+      },
+      {
+       "n": 12,
+       "text": "Forests have been cleared to make ______ ponds.",
+       "answer": [
+        "shrimp"
+       ]
+      },
+      {
+       "n": 13,
+       "text": "Successful projects first restore the movement of ______.",
+       "answer": [
+        "tides"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The rise of the repair movement",
+   "text": "A. On a Saturday morning in many towns, people carry broken kettles, torn jackets and silent radios to a community hall. Volunteers sit at tables with screwdrivers and sewing machines. There is no charge. The visitor is expected to stay, watch and, if possible, help. Events of this kind, often called repair cafes, began in the Netherlands in 2009 and have since spread to dozens of countries.\n\nB. Their popularity reflects a frustration. Many modern products are difficult to open. Parts are glued where they were once screwed, manuals are not published, and a replacement component may cost nearly as much as a new item. The owner is gently pushed towards throwing the object away.\n\nC. The environmental argument for repair is strong. For items such as phones and laptops, most of the carbon released over their lifetime is produced during manufacture rather than use. Keeping one for an extra year therefore saves more than many people expect. Discarded electronics also contain metals that are expensive to mine and, if burned or dumped, can poison soil and water.\n\nD. Campaigners have turned to the law. They argue for a right to repair: manufacturers should supply spare parts and instructions for a reasonable number of years and should not use software to disable devices fixed by independent workshops. Some governments have introduced rules of this kind, though they usually cover only certain products.\n\nE. Manufacturers raise objections. Sealed designs, they say, allow devices to be thinner and more resistant to water, and poor repairs to batteries can cause fires. These concerns are not empty, but critics note that safety could be addressed through training and good instructions instead of restriction.\n\nF. In much of South Asia, repair never went away. Markets full of tiny stalls can revive a phone that a company would declare beyond saving. The challenge there is different: workers are skilled but often learn informally, handle hazardous materials without protection and have no official recognition.",
+   "groups": [
+    {
+     "type": "matching",
+     "instructions": "Choose the correct heading for paragraphs A to E.",
+     "questions": [
+      {
+       "n": 14,
+       "text": "Paragraph A",
+       "answer": "iv"
+      },
+      {
+       "n": 15,
+       "text": "Paragraph B",
+       "answer": "vi"
+      },
+      {
+       "n": 16,
+       "text": "Paragraph C",
+       "answer": "i"
+      },
+      {
+       "n": 17,
+       "text": "Paragraph D",
+       "answer": "ii"
+      },
+      {
+       "n": 18,
+       "text": "Paragraph E",
+       "answer": "v"
+      }
+     ],
+     "options": [
+      {
+       "key": "i",
+       "text": "Why keeping products longer helps the planet"
+      },
+      {
+       "key": "ii",
+       "text": "Seeking change through legislation"
+      },
+      {
+       "key": "iii",
+       "text": "The price of second-hand goods"
+      },
+      {
+       "key": "iv",
+       "text": "How community repair events work"
+      },
+      {
+       "key": "v",
+       "text": "The case made by producers"
+      },
+      {
+       "key": "vi",
+       "text": "Obstacles built into products"
+      },
+      {
+       "key": "vii",
+       "text": "Training in schools"
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instructions": "Choose the correct letter.",
+     "questions": [
+      {
+       "n": 19,
+       "text": "Visitors to a repair cafe are expected to",
+       "answer": "C",
+       "options": [
+        {
+         "key": "A",
+         "text": "pay for parts and labour."
+        },
+        {
+         "key": "B",
+         "text": "leave items overnight."
+        },
+        {
+         "key": "C",
+         "text": "remain and take part if they can."
+        },
+        {
+         "key": "D",
+         "text": "bring their own tools."
+        }
+       ]
+      },
+      {
+       "n": 20,
+       "text": "For phones, most lifetime carbon comes from",
+       "answer": "A",
+       "options": [
+        {
+         "key": "A",
+         "text": "manufacture."
+        },
+        {
+         "key": "B",
+         "text": "charging."
+        },
+        {
+         "key": "C",
+         "text": "transport to the user."
+        },
+        {
+         "key": "D",
+         "text": "disposal."
+        }
+       ]
+      },
+      {
+       "n": 21,
+       "text": "Critics answer manufacturers' safety concerns by suggesting",
+       "answer": "B",
+       "options": [
+        {
+         "key": "A",
+         "text": "banning battery repairs."
+        },
+        {
+         "key": "B",
+         "text": "training and clear instructions."
+        },
+        {
+         "key": "C",
+         "text": "thicker devices."
+        },
+        {
+         "key": "D",
+         "text": "higher prices."
+        }
+       ]
+      },
+      {
+       "n": 22,
+       "text": "What problem does the writer identify in South Asian repair markets?",
+       "answer": "D",
+       "options": [
+        {
+         "key": "A",
+         "text": "a lack of skill"
+        },
+        {
+         "key": "B",
+         "text": "a shortage of customers"
+        },
+        {
+         "key": "C",
+         "text": "high prices"
+        },
+        {
+         "key": "D",
+         "text": "unsafe and unrecognised work"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "instructions": "Complete each sentence. Write ONE WORD ONLY from the text.",
+     "questions": [
+      {
+       "n": 23,
+       "text": "Repair cafes started in the ______ in 2009.",
+       "answer": [
+        "Netherlands"
+       ]
+      },
+      {
+       "n": 24,
+       "text": "Components are often ______ instead of screwed.",
+       "answer": [
+        "glued"
+       ]
+      },
+      {
+       "n": 25,
+       "text": "Dumped electronics can poison soil and ______.",
+       "answer": [
+        "water"
+       ]
+      },
+      {
+       "n": 26,
+       "text": "Manufacturers say sealed designs make devices ______.",
+       "answer": [
+        "thinner"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Should we trust expert intuition?",
+   "text": "We admire the doctor who senses that something is wrong before any test has been run, and the electrician who hears a hum and knows which connection is loose. Popular books often present such moments as a mysterious gift. I believe they are nothing of the kind, and that treating them as magic leads us to trust intuition in places where it deserves none.\n\nIntuition, in the useful sense, is recognition. An experienced person has met a pattern many times and identifies it before being able to explain it. This requires two conditions. First, the world in which the person works must be reasonably regular, so that the same signs tend to lead to the same results. Second, the person must receive feedback quickly and clearly enough to learn from it. A firefighter or a nurse often has both. Someone predicting share prices five years ahead has neither, however many years he has spent at it.\n\nThe difficulty is that confidence does not distinguish between the two cases. The forecaster feels as certain as the nurse, perhaps more so. Listeners, too, tend to be persuaded by fluent and decisive speakers. I have seen committees prefer a bold wrong answer to a cautious correct one, and I doubt this is rare.\n\nIt does not follow that formal rules should always replace judgement. Checklists have reduced errors in surgery and aviation, but a checklist is written for expected situations. When something unexpected happens, an experienced person who notices that the usual picture does not fit may be the only safeguard. The sensible arrangement is therefore not rules or intuition but rules that free attention, so that experts can watch for what the rules did not foresee.\n\nFor those who manage others, the lesson is practical. Instead of asking how sure someone is, ask how often they have faced this kind of problem and how they found out whether they were right. If the answer to the second question is that they never did, their certainty tells us about their temperament and very little about the problem.",
+   "groups": [
+    {
+     "type": "ynng",
+     "instructions": "Do the statements agree with the writer's views? Choose YES, NO or NOT GIVEN.",
+     "questions": [
+      {
+       "n": 27,
+       "text": "Expert intuition is a mysterious gift.",
+       "answer": "NO"
+      },
+      {
+       "n": 28,
+       "text": "Useful intuition depends on having seen patterns before.",
+       "answer": "YES"
+      },
+      {
+       "n": 29,
+       "text": "Nurses are generally paid less than their judgement deserves.",
+       "answer": "NOT GIVEN"
+      },
+      {
+       "n": 30,
+       "text": "A confident feeling is a reliable sign that a judgement is sound.",
+       "answer": "NO"
+      },
+      {
+       "n": 31,
+       "text": "Checklists have helped to cut mistakes in some professions.",
+       "answer": "YES"
+      },
+      {
+       "n": 32,
+       "text": "Rules should completely replace personal judgement.",
+       "answer": "NO"
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instructions": "Choose the correct letter.",
+     "questions": [
+      {
+       "n": 33,
+       "text": "Which is one condition for reliable intuition?",
+       "answer": "B",
+       "options": [
+        {
+         "key": "A",
+         "text": "high intelligence"
+        },
+        {
+         "key": "B",
+         "text": "a reasonably regular environment"
+        },
+        {
+         "key": "C",
+         "text": "working in a team"
+        },
+        {
+         "key": "D",
+         "text": "formal qualifications"
+        }
+       ]
+      },
+      {
+       "n": 34,
+       "text": "The share price forecaster is an example of someone who",
+       "answer": "A",
+       "options": [
+        {
+         "key": "A",
+         "text": "lacks both necessary conditions."
+        },
+        {
+         "key": "B",
+         "text": "learns from quick feedback."
+        },
+        {
+         "key": "C",
+         "text": "is usually cautious."
+        },
+        {
+         "key": "D",
+         "text": "relies on checklists."
+        }
+       ]
+      },
+      {
+       "n": 35,
+       "text": "According to the writer, an expert is valuable in unexpected situations because they",
+       "answer": "D",
+       "options": [
+        {
+         "key": "A",
+         "text": "can write new rules immediately."
+        },
+        {
+         "key": "B",
+         "text": "work faster than others."
+        },
+        {
+         "key": "C",
+         "text": "never make errors."
+        },
+        {
+         "key": "D",
+         "text": "can notice that something does not fit."
+        }
+       ]
+      },
+      {
+       "n": 36,
+       "text": "The writer advises managers to ask about",
+       "answer": "C",
+       "options": [
+        {
+         "key": "A",
+         "text": "a person's confidence."
+        },
+        {
+         "key": "B",
+         "text": "a person's age."
+        },
+        {
+         "key": "C",
+         "text": "past experience and how results were checked."
+        },
+        {
+         "key": "D",
+         "text": "what colleagues think."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "instructions": "Complete each sentence. Write ONE WORD ONLY from the text.",
+     "questions": [
+      {
+       "n": 37,
+       "text": "The writer describes useful intuition as ______.",
+       "answer": [
+        "recognition"
+       ]
+      },
+      {
+       "n": 38,
+       "text": "People learn when ______ is quick and clear.",
+       "answer": [
+        "feedback"
+       ]
+      },
+      {
+       "n": 39,
+       "text": "Listeners are often persuaded by speakers who are ______ and decisive.",
+       "answer": [
+        "fluent"
+       ]
+      },
+      {
+       "n": 40,
+       "text": "Certainty without checking mainly reveals a person's ______.",
+       "answer": [
+        "temperament"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

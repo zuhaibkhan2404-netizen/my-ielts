@@ -1,0 +1,24 @@
+{
+ "title": "Speaking Test 2",
+ "topic": "Work and study · a piece of technology",
+ "part1": [
+  "Do you work or are you a student?",
+  "Why did you choose that field?",
+  "What is a typical day like for you?",
+  "What would you like to change about your routine?"
+ ],
+ "part2": {
+  "cue": "Describe a piece of technology that you use often.",
+  "points": [
+   "what it is",
+   "when you started using it",
+   "what you use it for",
+   "and explain how your life would be different without it"
+  ]
+ },
+ "part3": [
+  "Why do some people resist new technology?",
+  "Will artificial intelligence create or remove jobs?",
+  "Should children's screen time be limited by law?"
+ ]
+}
