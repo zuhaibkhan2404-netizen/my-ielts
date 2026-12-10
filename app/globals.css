@@ -50,3 +50,8 @@ figure { margin:16px 0; } .legend { display:flex; flex-wrap:wrap; gap:14px; marg
 .continue { display:block; margin-bottom:16px; } .continue progress { display:block; width:100%; }
 .cover { display:flex; flex-direction:column; justify-content:center; align-items:center; height:190px; border-radius:10px; color:#fff; margin-bottom:12px; } .cover b { font-size:72px; line-height:1.1; } .set .cover small { color:#fff; letter-spacing:2px; text-transform:uppercase; }
 .c0 { background:linear-gradient(135deg,#7c3aed,#4f46e5); } .c1 { background:linear-gradient(135deg,#0f766e,#0891b2); } .c2 { background:linear-gradient(135deg,#b45309,#dc2626); } .c3 { background:linear-gradient(135deg,#1d4ed8,#0f172a); }
+.book { display:flex; flex-wrap:wrap; gap:20px; align-items:flex-start; } .book .cover { width:170px; height:230px; margin:0; } .book .cover small { color:#fff; letter-spacing:2px; text-transform:uppercase; }
+.book-tests { flex:1; min-width:240px; }
+.row { display:flex; flex-wrap:wrap; gap:6px 16px; justify-content:space-between; padding:10px 0; border-top:1px solid var(--line); color:var(--text); }
+.score small { display:block; color:var(--muted); max-width:150px; }
+.breakdown { display:grid; grid-template-columns:minmax(0,200px) 1fr 50px; gap:10px; align-items:center; font-size:14px; max-width:560px; } .breakdown progress { width:100%; }

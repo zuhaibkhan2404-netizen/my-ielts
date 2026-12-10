@@ -1,0 +1,503 @@
+{
+ "title": "Reading Test 4",
+ "topic": "Mapping the ocean · vanishing languages · boredom",
+ "minutes": 60,
+ "sections": [
+  {
+   "title": "How maps of the ocean floor were made",
+   "text": "A. For most of history, sailors knew the depth of the sea only close to shore. To measure it, they lowered a lead weight on a marked line until it touched bottom. In deep water a single measurement could take hours, and currents pulled the line sideways, so the results were often wrong.\n\nB. In 1872 a British ship, HMS Challenger, set out on a voyage lasting more than three years. Its scientists recorded depths, temperatures and living creatures across the world's oceans. They found that the sea floor was not a flat plain, but their soundings were too widely spaced to show its shape.\n\nC. Echo sounding changed matters in the twentieth century. A ship sends a pulse of sound downwards and times how long it takes to return. Because the speed of sound in water is roughly known, the depth can be calculated. A moving ship could now collect a continuous line of measurements.\n\nD. In the 1950s Marie Tharp, working with Bruce Heezen in the United States, plotted such lines by hand. Women were then rarely permitted on research ships, so she worked from data that others gathered. In the middle of the Atlantic she identified a deep valley running along a mountain ridge. Heezen at first dismissed her interpretation, but it later became important evidence that continents move.\n\nE. Modern ships use multibeam sonar, which maps a wide strip of the floor on each pass. Satellites contribute too: because large underwater mountains slightly raise the sea surface above them, their presence can be detected from space, although only in outline.\n\nF. Despite these tools, much of the ocean floor has still not been measured in detail. International projects now ask fishing boats and private vessels to share their depth records. The information helps in laying cables, forecasting how tsunamis will travel and understanding where marine life gathers.",
+   "groups": [
+    {
+     "type": "matching",
+     "instructions": "Which paragraph contains the following information? Choose the correct letter.",
+     "questions": [
+      {
+       "n": 1,
+       "text": "a method that detects mountains from space",
+       "answer": "E"
+      },
+      {
+       "n": 2,
+       "text": "difficulties with measuring by line",
+       "answer": "A"
+      },
+      {
+       "n": 3,
+       "text": "a discovery that supported the idea of moving continents",
+       "answer": "D"
+      },
+      {
+       "n": 4,
+       "text": "a request for help from other boats",
+       "answer": "F"
+      },
+      {
+       "n": 5,
+       "text": "the principle of timing a returning signal",
+       "answer": "C"
+      }
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "Paragraph A"
+      },
+      {
+       "key": "B",
+       "text": "Paragraph B"
+      },
+      {
+       "key": "C",
+       "text": "Paragraph C"
+      },
+      {
+       "key": "D",
+       "text": "Paragraph D"
+      },
+      {
+       "key": "E",
+       "text": "Paragraph E"
+      },
+      {
+       "key": "F",
+       "text": "Paragraph F"
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instructions": "Do the statements agree with the information in the text? Choose TRUE, FALSE or NOT GIVEN.",
+     "questions": [
+      {
+       "n": 6,
+       "text": "Early deep water measurements were usually accurate.",
+       "answer": "FALSE"
+      },
+      {
+       "n": 7,
+       "text": "The Challenger voyage lasted over three years.",
+       "answer": "TRUE"
+      },
+      {
+       "n": 8,
+       "text": "Tharp collected the data herself on research ships.",
+       "answer": "FALSE"
+      },
+      {
+       "n": 9,
+       "text": "Multibeam sonar was invented by Heezen.",
+       "answer": "NOT GIVEN"
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "instructions": "Complete each sentence. Write ONE WORD ONLY from the text.",
+     "questions": [
+      {
+       "n": 10,
+       "text": "Sailors lowered a ______ weight on a line.",
+       "answer": [
+        "lead"
+       ]
+      },
+      {
+       "n": 11,
+       "text": "Tharp found a deep ______ along an Atlantic ridge.",
+       "answer": [
+        "valley"
+       ]
+      },
+      {
+       "n": 12,
+       "text": "Underwater mountains slightly ______ the sea surface.",
+       "answer": [
+        "raise"
+       ]
+      },
+      {
+       "n": 13,
+       "text": "Depth data helps predict the path of ______.",
+       "answer": [
+        "tsunamis"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Why some languages are disappearing",
+   "text": "A. Linguists estimate that around seven thousand languages are spoken today, but they are very unevenly shared. A small number account for most of the world's population, while thousands have only a few thousand speakers or fewer. Many of these are no longer being learned by children.\n\nB. A language seldom vanishes because people suddenly decide to abandon it. More often the change takes three generations. Grandparents speak the old language; their children are comfortable in both it and a national language; the grandchildren understand a few phrases at most. At each step the choice seems reasonable.\n\nC. The pressures are practical. Schooling, government services and paid work are usually conducted in a dominant language. Parents who want their children to succeed may stop using their own at home. Migration to cities mixes people who then need a common means of communication.\n\nD. What is lost is more than vocabulary. Languages record knowledge of plants, weather and local places that may not be written anywhere else. They carry songs and ways of telling stories. For many communities they are also a central part of identity, and their decline is felt as a personal loss.\n\nE. Revival is difficult but not impossible. In New Zealand, preschools called language nests placed young children with fluent Maori-speaking elders. In Wales, education in Welsh has increased the number of young people with some command of it. Such efforts succeed best when the language is useful outside the classroom.\n\nF. Technology cuts both ways. Phones and television bring dominant languages into remote homes. Yet the same devices allow speakers to record elders, build dictionaries and send messages in languages that were rarely written before.",
+   "groups": [
+    {
+     "type": "matching",
+     "instructions": "Choose the correct heading for paragraphs A to E.",
+     "questions": [
+      {
+       "n": 14,
+       "text": "Paragraph A",
+       "answer": "iii"
+      },
+      {
+       "n": 15,
+       "text": "Paragraph B",
+       "answer": "vi"
+      },
+      {
+       "n": 16,
+       "text": "Paragraph C",
+       "answer": "i"
+      },
+      {
+       "n": 17,
+       "text": "Paragraph D",
+       "answer": "v"
+      },
+      {
+       "n": 18,
+       "text": "Paragraph E",
+       "answer": "ii"
+      }
+     ],
+     "options": [
+      {
+       "key": "i",
+       "text": "Everyday reasons for switching"
+      },
+      {
+       "key": "ii",
+       "text": "Attempts to bring languages back"
+      },
+      {
+       "key": "iii",
+       "text": "An unequal distribution of speakers"
+      },
+      {
+       "key": "iv",
+       "text": "The oldest written records"
+      },
+      {
+       "key": "v",
+       "text": "The things that disappear with a language"
+      },
+      {
+       "key": "vi",
+       "text": "A gradual process across a family"
+      },
+      {
+       "key": "vii",
+       "text": "The difficulty of learning grammar"
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instructions": "Choose the correct letter.",
+     "questions": [
+      {
+       "n": 19,
+       "text": "According to paragraph B, the shift to a new language usually",
+       "answer": "C",
+       "options": [
+        {
+         "key": "A",
+         "text": "happens within a year."
+        },
+        {
+         "key": "B",
+         "text": "is forced by a single law."
+        },
+        {
+         "key": "C",
+         "text": "takes place over three generations."
+        },
+        {
+         "key": "D",
+         "text": "begins with grandparents."
+        }
+       ]
+      },
+      {
+       "n": 20,
+       "text": "Language nests brought children together with",
+       "answer": "A",
+       "options": [
+        {
+         "key": "A",
+         "text": "fluent older speakers."
+        },
+        {
+         "key": "B",
+         "text": "foreign teachers."
+        },
+        {
+         "key": "C",
+         "text": "computer programs."
+        },
+        {
+         "key": "D",
+         "text": "university students."
+        }
+       ]
+      },
+      {
+       "n": 21,
+       "text": "Revival works best when the language",
+       "answer": "B",
+       "options": [
+        {
+         "key": "A",
+         "text": "is taught only at school."
+        },
+        {
+         "key": "B",
+         "text": "has a use beyond lessons."
+        },
+        {
+         "key": "C",
+         "text": "has a simple grammar."
+        },
+        {
+         "key": "D",
+         "text": "is spoken in cities."
+        }
+       ]
+      },
+      {
+       "n": 22,
+       "text": "The writer's view of technology is that it",
+       "answer": "D",
+       "options": [
+        {
+         "key": "A",
+         "text": "only harms small languages."
+        },
+        {
+         "key": "B",
+         "text": "only helps small languages."
+        },
+        {
+         "key": "C",
+         "text": "has no real effect."
+        },
+        {
+         "key": "D",
+         "text": "can both harm and help."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "instructions": "Complete each sentence. Write ONE WORD ONLY from the text.",
+     "questions": [
+      {
+       "n": 23,
+       "text": "About seven ______ languages are spoken today.",
+       "answer": [
+        "thousand"
+       ]
+      },
+      {
+       "n": 24,
+       "text": "______ to cities creates a need for a shared language.",
+       "answer": [
+        "migration"
+       ]
+      },
+      {
+       "n": 25,
+       "text": "For many groups, language is central to their ______.",
+       "answer": [
+        "identity"
+       ]
+      },
+      {
+       "n": 26,
+       "text": "Speakers can use devices to build ______.",
+       "answer": [
+        "dictionaries"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The case for boredom",
+   "text": "Few experiences are now so easy to escape as boredom. A queue, a bus journey or a pause before a lecture can be filled at once from the phone in one's pocket. Most of us regard this as progress. I am less sure, although I have no wish to praise boredom as a pleasure. It is not one.\n\nBoredom is better understood as a signal. Like hunger, it is uncomfortable for a reason: it tells us that what we are doing is not engaging us and prompts us to look for something else. The question is what we look for. If the nearest remedy is a stream of short videos, the signal is silenced without anything having changed.\n\nSome psychologists have reported that people given a dull task, such as copying telephone numbers, afterwards produced more ideas on a creative exercise than people who had not done the dull task. The findings are interesting but should be treated with caution, as the studies were small and later work has not always agreed. I would not advise anyone to copy numbers in the hope of becoming an inventor.\n\nMy argument rests on something more modest. Unoccupied time allows the mind to return to unfinished matters: a disagreement, a doubt about one's work, a half formed plan. This is not always comfortable, which may be exactly why we avoid it. A person who never has an idle moment may never get round to noticing that he is unhappy in his job.\n\nChildren raise the matter sharply. Many parents treat a bored child as a problem to be solved within minutes. Yet a child who is left a little while with nothing arranged must invent an activity, and invention is a habit worth acquiring. This is no excuse for neglect. A child needs materials, safety and an adult who is available. What the child does not need is entertainment on demand. We might offer ourselves the same treatment, and occasionally leave the phone where it is.",
+   "groups": [
+    {
+     "type": "ynng",
+     "instructions": "Do the statements agree with the writer's views? Choose YES, NO or NOT GIVEN.",
+     "questions": [
+      {
+       "n": 27,
+       "text": "The writer believes boredom is enjoyable.",
+       "answer": "NO"
+      },
+      {
+       "n": 28,
+       "text": "Boredom has a useful function, rather like hunger.",
+       "answer": "YES"
+      },
+      {
+       "n": 29,
+       "text": "The research on dull tasks proves that boredom causes creativity.",
+       "answer": "NO"
+      },
+      {
+       "n": 30,
+       "text": "Adults are bored more often than children.",
+       "answer": "NOT GIVEN"
+      },
+      {
+       "n": 31,
+       "text": "Idle time can bring unresolved matters back to mind.",
+       "answer": "YES"
+      },
+      {
+       "n": 32,
+       "text": "Leaving children bored means they can be neglected.",
+       "answer": "NO"
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instructions": "Choose the correct letter.",
+     "questions": [
+      {
+       "n": 33,
+       "text": "What concerns the writer about filling boredom with short videos?",
+       "answer": "B",
+       "options": [
+        {
+         "key": "A",
+         "text": "The videos are expensive."
+        },
+        {
+         "key": "B",
+         "text": "The signal is removed but the situation stays the same."
+        },
+        {
+         "key": "C",
+         "text": "The videos are often untrue."
+        },
+        {
+         "key": "D",
+         "text": "They make people hungry."
+        }
+       ]
+      },
+      {
+       "n": 34,
+       "text": "Why does the writer urge caution about the studies?",
+       "answer": "C",
+       "options": [
+        {
+         "key": "A",
+         "text": "They were carried out by parents."
+        },
+        {
+         "key": "B",
+         "text": "They used children."
+        },
+        {
+         "key": "C",
+         "text": "They were small and not always confirmed."
+        },
+        {
+         "key": "D",
+         "text": "They were very old."
+        }
+       ]
+      },
+      {
+       "n": 35,
+       "text": "The example of an unhappy worker illustrates",
+       "answer": "A",
+       "options": [
+        {
+         "key": "A",
+         "text": "what a person may fail to notice without idle time."
+        },
+        {
+         "key": "B",
+         "text": "why jobs are boring."
+        },
+        {
+         "key": "C",
+         "text": "how phones improve work."
+        },
+        {
+         "key": "D",
+         "text": "why people change careers often."
+        }
+       ]
+      },
+      {
+       "n": 36,
+       "text": "The writer thinks a bored child needs",
+       "answer": "D",
+       "options": [
+        {
+         "key": "A",
+         "text": "constant entertainment."
+        },
+        {
+         "key": "B",
+         "text": "to be left entirely alone."
+        },
+        {
+         "key": "C",
+         "text": "a phone."
+        },
+        {
+         "key": "D",
+         "text": "safety and materials but not instant amusement."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "instructions": "Complete each sentence. Write ONE WORD ONLY from the text.",
+     "questions": [
+      {
+       "n": 37,
+       "text": "The writer compares boredom to ______.",
+       "answer": [
+        "hunger"
+       ]
+      },
+      {
+       "n": 38,
+       "text": "In one study, people had to copy ______ numbers.",
+       "answer": [
+        "telephone"
+       ]
+      },
+      {
+       "n": 39,
+       "text": "The writer calls ______ a habit worth acquiring.",
+       "answer": [
+        "invention"
+       ]
+      },
+      {
+       "n": 40,
+       "text": "Children should have an adult who is ______.",
+       "answer": [
+        "available"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

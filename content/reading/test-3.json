@@ -1,0 +1,503 @@
+{
+ "title": "Reading Test 3",
+ "topic": "Cooling without power · earthworms · silence in meetings",
+ "minutes": 60,
+ "sections": [
+  {
+   "title": "Keeping food cold without electricity",
+   "text": "A. In many villages where the power supply is unreliable or absent, vegetables picked in the morning are soft by evening. Farmers must sell quickly, often at whatever price a trader offers. One inexpensive answer is a cooler made from two clay pots, one placed inside the other, with the gap between them filled with wet sand.\n\nB. The principle is evaporation. Water in the sand seeps through the outer pot and turns into vapour on its surface. This change requires energy, which is drawn as heat from the pot and its contents. As long as the sand is kept damp and air can move around the outside, the inner chamber stays cooler than its surroundings.\n\nC. The idea is ancient, and porous jars have long been used to cool drinking water. A teacher in northern Nigeria, Mohammed Bah Abba, drew attention to the double-pot form in the 1990s. He had it made by local potters and demonstrated it in villages through short plays, since many of the people he wished to reach could not read.\n\nD. The device has clear limits. It works well in hot, dry air, where water evaporates readily. In humid coastal areas or during the monsoon, evaporation slows and the cooling almost disappears. Nor can it reach the temperatures of a refrigerator, so it is unsuitable for meat or medicines that must be kept very cold.\n\nE. Where conditions are right, the benefits reach beyond the kitchen. Produce that lasts several extra days can be taken to market when prices are better. Girls who were previously sent out daily to sell food before it spoiled have, in some accounts, been able to attend school more regularly. Potters gain a new source of income.\n\nF. Engineers have since tried larger versions: small brick rooms with wet sand between double walls, sometimes with a fan driven by a solar panel. These hold far more, but they cost more to build and need someone to organise their shared use.",
+   "groups": [
+    {
+     "type": "matching",
+     "instructions": "Which paragraph contains the following information? Choose the correct letter.",
+     "questions": [
+      {
+       "n": 1,
+       "text": "conditions under which the cooler performs poorly",
+       "answer": "D"
+      },
+      {
+       "n": 2,
+       "text": "an unusual way of teaching people about the device",
+       "answer": "C"
+      },
+      {
+       "n": 3,
+       "text": "an account of the physical process involved",
+       "answer": "B"
+      },
+      {
+       "n": 4,
+       "text": "bigger designs and their drawbacks",
+       "answer": "F"
+      },
+      {
+       "n": 5,
+       "text": "a possible effect on children's education",
+       "answer": "E"
+      }
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "Paragraph A"
+      },
+      {
+       "key": "B",
+       "text": "Paragraph B"
+      },
+      {
+       "key": "C",
+       "text": "Paragraph C"
+      },
+      {
+       "key": "D",
+       "text": "Paragraph D"
+      },
+      {
+       "key": "E",
+       "text": "Paragraph E"
+      },
+      {
+       "key": "F",
+       "text": "Paragraph F"
+      }
+     ]
+    },
+    {
+     "type": "tfng",
+     "instructions": "Do the statements agree with the information in the text? Choose TRUE, FALSE or NOT GIVEN.",
+     "questions": [
+      {
+       "n": 6,
+       "text": "The cooler uses two pots with damp sand between them.",
+       "answer": "TRUE"
+      },
+      {
+       "n": 7,
+       "text": "Cooling clay jars were first used in the 1990s.",
+       "answer": "FALSE"
+      },
+      {
+       "n": 8,
+       "text": "Abba earned a large profit from selling the pots.",
+       "answer": "NOT GIVEN"
+      },
+      {
+       "n": 9,
+       "text": "The device is suitable for storing meat for long periods.",
+       "answer": "FALSE"
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "instructions": "Complete each sentence. Write ONE WORD ONLY from the text.",
+     "questions": [
+      {
+       "n": 10,
+       "text": "The cooling depends on the process of ______.",
+       "answer": [
+        "evaporation"
+       ]
+      },
+      {
+       "n": 11,
+       "text": "Abba used short ______ to demonstrate the cooler.",
+       "answer": [
+        "plays"
+       ]
+      },
+      {
+       "n": 12,
+       "text": "Cooling nearly stops in ______ coastal areas.",
+       "answer": [
+        "humid"
+       ]
+      },
+      {
+       "n": 13,
+       "text": "Some brick rooms have a fan powered by a ______ panel.",
+       "answer": [
+        "solar"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The hidden work of earthworms",
+   "text": "A. A farmer turning over a spade of soil and finding it full of worms usually takes this as a good sign. The belief is old, but it was not always shared. Gardeners once treated worms as pests that damaged roots. Charles Darwin helped to change this view with a book, published in 1881, based on decades of patient observation.\n\nB. Worms feed on dead plant matter and the soil that surrounds it. What passes through them is left behind as casts, small heaps that are richer in available nutrients than the soil around them. By dragging fallen leaves into their burrows, worms also speed up the return of those nutrients to the ground.\n\nC. Their burrows matter as much as their feeding. Channels left by deep-living species allow rain to drain quickly instead of running off the surface, which reduces erosion. The same channels let air reach roots, and young roots often follow them downward because the path offers little resistance.\n\nD. Not all worms live the same way. Some remain in the leaf litter on the surface. Others move horizontally through the upper soil and rarely appear above it. A third group digs vertical burrows that may reach well over a metre in depth, and returns to the surface at night to collect food.\n\nE. Intensive farming can reduce worm numbers sharply. Ploughing cuts burrows apart and exposes the animals to birds and drying air. Leaving fields bare removes their food. Farmers who disturb the soil less and leave crop remains on the surface commonly report that populations recover within a few years.\n\nF. Yet worms are not helpful everywhere. In some northern forests of North America, which developed without them after the last ice age, introduced species are consuming the thick layer of litter that many wild plants need to germinate. There, the animal so welcome on a farm is regarded as an invader.",
+   "groups": [
+    {
+     "type": "matching",
+     "instructions": "Choose the correct heading for paragraphs A to E.",
+     "questions": [
+      {
+       "n": 14,
+       "text": "Paragraph A",
+       "answer": "v"
+      },
+      {
+       "n": 15,
+       "text": "Paragraph B",
+       "answer": "ii"
+      },
+      {
+       "n": 16,
+       "text": "Paragraph C",
+       "answer": "vi"
+      },
+      {
+       "n": 17,
+       "text": "Paragraph D",
+       "answer": "i"
+      },
+      {
+       "n": 18,
+       "text": "Paragraph E",
+       "answer": "iii"
+      }
+     ],
+     "options": [
+      {
+       "key": "i",
+       "text": "Three different ways of living"
+      },
+      {
+       "key": "ii",
+       "text": "Recycling nutrients through feeding"
+      },
+      {
+       "key": "iii",
+       "text": "The effect of farming methods"
+      },
+      {
+       "key": "iv",
+       "text": "Selling worms as a business"
+      },
+      {
+       "key": "v",
+       "text": "A change in reputation"
+      },
+      {
+       "key": "vi",
+       "text": "Benefits of tunnels"
+      },
+      {
+       "key": "vii",
+       "text": "How worms reproduce"
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instructions": "Choose the correct letter.",
+     "questions": [
+      {
+       "n": 19,
+       "text": "Darwin's conclusions were based on",
+       "answer": "B",
+       "options": [
+        {
+         "key": "A",
+         "text": "a short experiment."
+        },
+        {
+         "key": "B",
+         "text": "many years of observation."
+        },
+        {
+         "key": "C",
+         "text": "reports from farmers."
+        },
+        {
+         "key": "D",
+         "text": "earlier books by gardeners."
+        }
+       ]
+      },
+      {
+       "n": 20,
+       "text": "Young roots often follow burrows because",
+       "answer": "C",
+       "options": [
+        {
+         "key": "A",
+         "text": "the burrows contain stored water."
+        },
+        {
+         "key": "B",
+         "text": "worms pull them down."
+        },
+        {
+         "key": "C",
+         "text": "it is easy to grow along them."
+        },
+        {
+         "key": "D",
+         "text": "the burrows are warmer."
+        }
+       ]
+      },
+      {
+       "n": 21,
+       "text": "Worms that dig vertically",
+       "answer": "A",
+       "options": [
+        {
+         "key": "A",
+         "text": "come up at night to gather food."
+        },
+        {
+         "key": "B",
+         "text": "never leave their burrows."
+        },
+        {
+         "key": "C",
+         "text": "live mainly in leaf litter."
+        },
+        {
+         "key": "D",
+         "text": "move only sideways."
+        }
+       ]
+      },
+      {
+       "n": 22,
+       "text": "The northern forests example shows that worms",
+       "answer": "D",
+       "options": [
+        {
+         "key": "A",
+         "text": "cannot survive cold winters."
+        },
+        {
+         "key": "B",
+         "text": "improve all soils."
+        },
+        {
+         "key": "C",
+         "text": "are disappearing there."
+        },
+        {
+         "key": "D",
+         "text": "can harm some ecosystems."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "instructions": "Complete each sentence. Write ONE WORD ONLY from the text.",
+     "questions": [
+      {
+       "n": 23,
+       "text": "Material left behind by worms is called ______.",
+       "answer": [
+        "casts"
+       ]
+      },
+      {
+       "n": 24,
+       "text": "Good drainage reduces ______ of the soil.",
+       "answer": [
+        "erosion"
+       ]
+      },
+      {
+       "n": 25,
+       "text": "______ cuts through burrows.",
+       "answer": [
+        "ploughing"
+       ]
+      },
+      {
+       "n": 26,
+       "text": "Introduced worms remove litter that plants need in order to ______.",
+       "answer": [
+        "germinate"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Is silence in meetings a sign of agreement?",
+   "text": "Chairs of meetings frequently end a discussion by asking whether anyone objects, waiting a few seconds and recording that the decision was unanimous. I have done this myself, and I now think it is one of the least reliable ways of finding out what a group believes.\n\nSilence has many causes. A junior member may disagree but expect no benefit from saying so. Someone who has not understood the proposal may be unwilling to admit it. Others assume that if the plan were seriously flawed, a better informed colleague would have spoken. When everyone reasons in this way, a group can approve something that most of its members privately doubt.\n\nThe usual remedy is to tell people to be braver. I find this unconvincing. It places the whole burden on those with the least power and ignores the signals they receive. If the last person to raise a concern was interrupted or later left off a project, others will have noticed. Courage is admirable, but an organisation that depends on it for ordinary information is badly designed.\n\nBetter methods change the situation instead. Members can write down their views before any discussion, so that the first confident voice does not set the direction. The most senior person can speak last. A chair can ask what might cause the plan to fail, a question which invites criticism without requiring anyone to oppose a colleague openly. None of these techniques is expensive, although each requires the chair to give up a little control.\n\nIt can be objected that endless consultation paralyses organisations, and that some decisions must be made quickly. This is true. But asking for written concerns takes minutes, while discovering a fault after money has been spent may cost months. Nor does hearing objections oblige a leader to accept them. People can generally live with a decision that went against them if they believe their reasons were weighed. What they find harder to forgive is being told afterwards that they had agreed.",
+   "groups": [
+    {
+     "type": "ynng",
+     "instructions": "Do the statements agree with the writer's views? Choose YES, NO or NOT GIVEN.",
+     "questions": [
+      {
+       "n": 27,
+       "text": "The writer has never ended a meeting by asking for objections.",
+       "answer": "NO"
+      },
+      {
+       "n": 28,
+       "text": "People may stay silent because they expect others to speak if there is a problem.",
+       "answer": "YES"
+      },
+      {
+       "n": 29,
+       "text": "Telling people to be braver is an adequate solution.",
+       "answer": "NO"
+      },
+      {
+       "n": 30,
+       "text": "Online meetings produce more silence than face to face ones.",
+       "answer": "NOT GIVEN"
+      },
+      {
+       "n": 31,
+       "text": "The recommended techniques cost very little.",
+       "answer": "YES"
+      },
+      {
+       "n": 32,
+       "text": "Leaders must accept every objection they hear.",
+       "answer": "NO"
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "instructions": "Choose the correct letter.",
+     "questions": [
+      {
+       "n": 33,
+       "text": "Why does the writer mention a person being interrupted?",
+       "answer": "A",
+       "options": [
+        {
+         "key": "A",
+         "text": "to show that others learn from how dissent is treated"
+        },
+        {
+         "key": "B",
+         "text": "to criticise long meetings"
+        },
+        {
+         "key": "C",
+         "text": "to argue that chairs should speak first"
+        },
+        {
+         "key": "D",
+         "text": "to show that juniors are often wrong"
+        }
+       ]
+      },
+      {
+       "n": 34,
+       "text": "What is the benefit of writing views before discussion?",
+       "answer": "C",
+       "options": [
+        {
+         "key": "A",
+         "text": "It shortens the meeting."
+        },
+        {
+         "key": "B",
+         "text": "It keeps opinions secret permanently."
+        },
+        {
+         "key": "C",
+         "text": "It stops an early speaker from shaping the others' views."
+        },
+        {
+         "key": "D",
+         "text": "It removes the need for a chair."
+        }
+       ]
+      },
+      {
+       "n": 35,
+       "text": "Asking what might cause a plan to fail",
+       "answer": "B",
+       "options": [
+        {
+         "key": "A",
+         "text": "forces people to oppose a colleague."
+        },
+        {
+         "key": "B",
+         "text": "makes criticism easier to offer."
+        },
+        {
+         "key": "C",
+         "text": "usually ends the project."
+        },
+        {
+         "key": "D",
+         "text": "is only useful for senior staff."
+        }
+       ]
+      },
+      {
+       "n": 36,
+       "text": "According to the final paragraph, people find it hardest to accept",
+       "answer": "D",
+       "options": [
+        {
+         "key": "A",
+         "text": "slow decisions."
+        },
+        {
+         "key": "B",
+         "text": "being outvoted."
+        },
+        {
+         "key": "C",
+         "text": "giving written comments."
+        },
+        {
+         "key": "D",
+         "text": "being said to have agreed when they had not."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "instructions": "Complete each sentence. Write ONE WORD ONLY from the text.",
+     "questions": [
+      {
+       "n": 37,
+       "text": "The writer says such decisions are wrongly recorded as ______.",
+       "answer": [
+        "unanimous"
+       ]
+      },
+      {
+       "n": 38,
+       "text": "An organisation relying on ______ for basic information is poorly designed.",
+       "answer": [
+        "courage"
+       ]
+      },
+      {
+       "n": 39,
+       "text": "The most ______ person can speak last.",
+       "answer": [
+        "senior"
+       ]
+      },
+      {
+       "n": 40,
+       "text": "Critics say endless ______ can paralyse an organisation.",
+       "answer": [
+        "consultation"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

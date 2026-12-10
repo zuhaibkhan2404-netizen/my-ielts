@@ -2,7 +2,9 @@ import { listTests } from "./content";
 import { MODULES } from "./types";
 import type { SetInfo } from "@/components/Library";
 
-// A practice set is the group of files that share a name, e.g. content/*/test-1.json.
+export const PER_BOOK = 4;
+
+// A test is the group of files that share a name, e.g. content/*/test-1.json. Four tests make a book.
 export function listSets(): SetInfo[] {
   const all = MODULES.flatMap((module) => listTests(module).map((t) => ({ module, id: t.id, topic: t.topic })));
   return [...new Set(all.map((t) => t.id))]

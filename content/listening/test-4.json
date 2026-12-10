@@ -1,0 +1,497 @@
+{
+ "title": "Listening Test 4",
+ "topic": "Lost bag · food festival · how bees navigate",
+ "minutes": 30,
+ "sections": [
+  {
+   "title": "Part 1: Reporting a lost bag",
+   "text": "Narrator: You will hear a woman reporting a bag left on a bus.\nOfficer: Lost property office, how can I help?\nWoman: I left my bag on a bus this morning.\nOfficer: I'm sorry to hear that. Your name?\nWoman: Sadia Baig. B, A, I, G.\nOfficer: Which bus route was it?\nWoman: Route 14, going towards the university.\nOfficer: What time did you get off?\nWoman: About a quarter past nine. Let's say 9.15.\nOfficer: Can you describe the bag?\nWoman: It's a backpack, dark green, with a broken zip on the front pocket.\nOfficer: What was inside?\nWoman: A calculator, my notebooks and a pair of glasses.\nOfficer: Any money or cards?\nWoman: No, thankfully. My wallet was in my pocket. But there was also a USB drive with my project on it.\nOfficer: Where were you sitting?\nWoman: At the back, next to the window.\nOfficer: Right. Items are brought to our depot on Mill Road at the end of each shift.\nWoman: When can I collect it if you find it?\nOfficer: We open from 10 until 5. There's a small charge of 100 rupees.\nWoman: Do I need to bring anything?\nOfficer: Your student card will do as identification.\nWoman: Will you phone me?\nOfficer: We usually send a text message. What's your number?",
+   "groups": [
+    {
+     "type": "gap",
+     "instructions": "Complete the notes. Write ONE WORD AND/OR A NUMBER.",
+     "questions": [
+      {
+       "n": 1,
+       "text": "Surname: ______",
+       "answer": [
+        "Baig"
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Bus route: ______",
+       "answer": [
+        "14",
+        "fourteen"
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Time left bus: ______ am",
+       "answer": [
+        "9.15"
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Colour of bag: dark ______",
+       "answer": [
+        "green"
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Damage: broken ______",
+       "answer": [
+        "zip"
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Contents: calculator, notebooks and ______",
+       "answer": [
+        "glasses"
+       ]
+      },
+      {
+       "n": 7,
+       "text": "Project is on a USB ______",
+       "answer": [
+        "drive"
+       ]
+      },
+      {
+       "n": 8,
+       "text": "Depot is on ______ Road",
+       "answer": [
+        "Mill"
+       ]
+      },
+      {
+       "n": 9,
+       "text": "Collection charge: ______ rupees",
+       "answer": [
+        "100"
+       ]
+      },
+      {
+       "n": 10,
+       "text": "Identification: student ______",
+       "answer": [
+        "card"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2: A talk about a food festival",
+   "text": "Narrator: You will hear an organiser speaking about a weekend food festival.\nOrganiser: Thanks for tuning in. This is the fourth year of our food festival, and it has moved from the sports ground to the seafront. The move was made not for the view but because the ground could not cope with the crowds.\nOrganiser: Entry is free for children under twelve. Adults pay at the gate, and there's no online booking. We strongly advise coming by public transport, as parking will be very limited.\nOrganiser: New this year are cooking lessons for families. And all stalls must now use plates that can be composted. Any money left after costs goes to a school meals programme.\nOrganiser: Now the areas. The Red zone is where you'll find seafood. The Blue zone has desserts. Go to the Green zone for vegetarian dishes. The Yellow zone hosts the cooking lessons. And live music is in the White zone.",
+   "groups": [
+    {
+     "type": "mcq",
+     "instructions": "Choose the correct letter.",
+     "questions": [
+      {
+       "n": 11,
+       "text": "The festival moved because the old site",
+       "answer": "B",
+       "options": [
+        {
+         "key": "A",
+         "text": "was too expensive."
+        },
+        {
+         "key": "B",
+         "text": "could not cope with the crowds."
+        },
+        {
+         "key": "C",
+         "text": "had a poor view."
+        }
+       ]
+      },
+      {
+       "n": 12,
+       "text": "Who gets in free?",
+       "answer": "A",
+       "options": [
+        {
+         "key": "A",
+         "text": "children under twelve"
+        },
+        {
+         "key": "B",
+         "text": "students"
+        },
+        {
+         "key": "C",
+         "text": "pensioners"
+        }
+       ]
+      },
+      {
+       "n": 13,
+       "text": "Visitors are advised to",
+       "answer": "C",
+       "options": [
+        {
+         "key": "A",
+         "text": "book online."
+        },
+        {
+         "key": "B",
+         "text": "arrive by car."
+        },
+        {
+         "key": "C",
+         "text": "use public transport."
+        }
+       ]
+      },
+      {
+       "n": 14,
+       "text": "What is new this year?",
+       "answer": "B",
+       "options": [
+        {
+         "key": "A",
+         "text": "a competition"
+        },
+        {
+         "key": "B",
+         "text": "family cooking lessons"
+        },
+        {
+         "key": "C",
+         "text": "a night market"
+        }
+       ]
+      },
+      {
+       "n": 15,
+       "text": "Remaining money will support",
+       "answer": "C",
+       "options": [
+        {
+         "key": "A",
+         "text": "a hospital."
+        },
+        {
+         "key": "B",
+         "text": "beach cleaning."
+        },
+        {
+         "key": "C",
+         "text": "school meals."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "matching",
+     "instructions": "What is in each zone? Choose A to F.",
+     "questions": [
+      {
+       "n": 16,
+       "text": "Red zone",
+       "answer": "D"
+      },
+      {
+       "n": 17,
+       "text": "Blue zone",
+       "answer": "A"
+      },
+      {
+       "n": 18,
+       "text": "Green zone",
+       "answer": "F"
+      },
+      {
+       "n": 19,
+       "text": "Yellow zone",
+       "answer": "B"
+      },
+      {
+       "n": 20,
+       "text": "White zone",
+       "answer": "E"
+      }
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "desserts"
+      },
+      {
+       "key": "B",
+       "text": "lessons in cooking"
+      },
+      {
+       "key": "C",
+       "text": "drinks"
+      },
+      {
+       "key": "D",
+       "text": "seafood"
+      },
+      {
+       "key": "E",
+       "text": "music"
+      },
+      {
+       "key": "F",
+       "text": "vegetarian food"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3: Choosing a dissertation topic",
+   "text": "Narrator: You will hear a student, Usman, talking with his supervisor.\nSupervisor: So, Usman, have you narrowed down your topic?\nUsman: I want to look at ride-hailing apps and their drivers.\nSupervisor: That's still broad. Which aspect?\nUsman: At first I thought about passenger safety, but what interests me now is drivers' working hours.\nSupervisor: Good. Why that?\nUsman: My neighbour drives, and he told me he often works twelve hours.\nSupervisor: A fine starting point, but one person is not evidence. How will you collect data?\nUsman: A short questionnaire, followed by a few interviews.\nSupervisor: How will you reach drivers?\nUsman: I thought of asking the companies.\nSupervisor: They rarely reply. Try the places where drivers wait, such as outside the railway station.\nUsman: I hadn't considered that. My main concern is that I've never analysed interviews.\nSupervisor: There's a workshop on that next month. Do attend.\nUsman: What should I read first?\nSupervisor: Begin with the recent review article rather than the textbook, which is out of date.\nUsman: And the proposal?\nSupervisor: It's due on the first of October. Keep it to three pages.\nUsman: Should I include a budget?\nSupervisor: No, but you must include a timeline. And remember to offer drivers anonymity.\nUsman: Shall we meet fortnightly?\nSupervisor: Yes, on Thursdays.",
+   "groups": [
+    {
+     "type": "mcq",
+     "instructions": "Choose the correct letter.",
+     "questions": [
+      {
+       "n": 21,
+       "text": "Usman's research will focus on",
+       "answer": "C",
+       "options": [
+        {
+         "key": "A",
+         "text": "passenger safety."
+        },
+        {
+         "key": "B",
+         "text": "app design."
+        },
+        {
+         "key": "C",
+         "text": "drivers' working hours."
+        }
+       ]
+      },
+      {
+       "n": 22,
+       "text": "His interest began because of",
+       "answer": "A",
+       "options": [
+        {
+         "key": "A",
+         "text": "something a neighbour said."
+        },
+        {
+         "key": "B",
+         "text": "a news story."
+        },
+        {
+         "key": "C",
+         "text": "a lecture."
+        }
+       ]
+      },
+      {
+       "n": 23,
+       "text": "The supervisor suggests finding drivers",
+       "answer": "B",
+       "options": [
+        {
+         "key": "A",
+         "text": "through the companies."
+        },
+        {
+         "key": "B",
+         "text": "at places where they wait."
+        },
+        {
+         "key": "C",
+         "text": "on social media."
+        }
+       ]
+      },
+      {
+       "n": 24,
+       "text": "Usman is mainly worried about",
+       "answer": "A",
+       "options": [
+        {
+         "key": "A",
+         "text": "analysing interviews."
+        },
+        {
+         "key": "B",
+         "text": "the cost."
+        },
+        {
+         "key": "C",
+         "text": "writing the proposal."
+        }
+       ]
+      },
+      {
+       "n": 25,
+       "text": "He should read first",
+       "answer": "C",
+       "options": [
+        {
+         "key": "A",
+         "text": "the textbook."
+        },
+        {
+         "key": "B",
+         "text": "a company report."
+        },
+        {
+         "key": "C",
+         "text": "a recent review article."
+        }
+       ]
+      },
+      {
+       "n": 26,
+       "text": "The proposal should be no longer than",
+       "answer": "B",
+       "options": [
+        {
+         "key": "A",
+         "text": "two pages."
+        },
+        {
+         "key": "B",
+         "text": "three pages."
+        },
+        {
+         "key": "C",
+         "text": "five pages."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "instructions": "Complete the notes. Write ONE WORD AND/OR A NUMBER.",
+     "questions": [
+      {
+       "n": 27,
+       "text": "There is a ______ on interview analysis next month.",
+       "answer": [
+        "workshop"
+       ]
+      },
+      {
+       "n": 28,
+       "text": "The proposal must include a ______.",
+       "answer": [
+        "timeline"
+       ]
+      },
+      {
+       "n": 29,
+       "text": "Drivers should be offered ______.",
+       "answer": [
+        "anonymity"
+       ]
+      },
+      {
+       "n": 30,
+       "text": "Meetings will be on ______.",
+       "answer": [
+        "Thursdays"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 4: Lecture on bees and navigation",
+   "text": "Narrator: You will hear part of a biology lecture about how honeybees find their way.\nLecturer: A honeybee may travel several kilometres from the hive and return directly. How does an animal with such a small brain manage it?\nLecturer: The main compass is the sun. Because the sun moves across the sky, a bee must correct for the time of day, and it does this using an internal clock. On cloudy days bees can still work out the sun's position from patterns of polarised light in patches of blue sky.\nLecturer: Distance is measured in a surprising way. A bee does not count wingbeats. It judges how much scenery has streamed past its eyes. When researchers made bees fly through a narrow patterned tunnel, the insects behaved as if they had flown much farther than they really had.\nLecturer: Landmarks matter too. A young bee makes short learning flights, circling the entrance and memorising its surroundings.\nLecturer: Most remarkably, a returning forager can tell others where food is by means of the waggle dance, described by Karl von Frisch. The angle of the dance relative to vertical shows the direction relative to the sun, and the duration of the waggle indicates distance. Nestmates follow in the darkness of the hive, relying on touch, sound and smell.\nLecturer: These abilities are vulnerable. Some pesticides, even in doses that do not kill, appear to impair memory, so that foragers fail to return. A colony that loses many workers in this way gradually weakens.",
+   "groups": [
+    {
+     "type": "gap",
+     "instructions": "Complete the notes. Write ONE WORD AND/OR A NUMBER.",
+     "questions": [
+      {
+       "n": 31,
+       "text": "The bee's main compass is the ______.",
+       "answer": [
+        "sun"
+       ]
+      },
+      {
+       "n": 32,
+       "text": "Bees adjust for time using an internal ______.",
+       "answer": [
+        "clock"
+       ]
+      },
+      {
+       "n": 33,
+       "text": "On cloudy days they use patterns of ______ light.",
+       "answer": [
+        "polarised",
+        "polarized"
+       ]
+      },
+      {
+       "n": 34,
+       "text": "Distance is judged from the ______ passing the eyes.",
+       "answer": [
+        "scenery"
+       ]
+      },
+      {
+       "n": 35,
+       "text": "In experiments bees flew through a patterned ______.",
+       "answer": [
+        "tunnel"
+       ]
+      },
+      {
+       "n": 36,
+       "text": "Young bees make short ______ flights.",
+       "answer": [
+        "learning"
+       ]
+      },
+      {
+       "n": 37,
+       "text": "The ______ dance communicates where food is.",
+       "answer": [
+        "waggle"
+       ]
+      },
+      {
+       "n": 38,
+       "text": "The length of the waggle shows ______.",
+       "answer": [
+        "distance"
+       ]
+      },
+      {
+       "n": 39,
+       "text": "Followers use touch, sound and ______.",
+       "answer": [
+        "smell"
+       ]
+      },
+      {
+       "n": 40,
+       "text": "Some pesticides appear to damage ______.",
+       "answer": [
+        "memory"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

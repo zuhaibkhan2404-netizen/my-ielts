@@ -8,6 +8,8 @@ import AudioPlayer from "./AudioPlayer";
 
 type Review = { summary: string; mistakes: { n: number; why: string; tip: string }[]; studyPlan: string[] };
 
+const TYPE_NAMES = { tfng: "True / False / Not Given", ynng: "Yes / No / Not Given", mcq: "Multiple choice", gap: "Completion", matching: "Matching" };
+
 const FIXED: Record<string, string[]> = { tfng: ["TRUE", "FALSE", "NOT GIVEN"], ynng: ["YES", "NO", "NOT GIVEN"] };
 
 export default function ObjectivePlayer({ test, module, drill = false }: { test: ObjectiveTest; module: "reading" | "listening"; drill?: boolean }) {
@@ -75,6 +77,18 @@ export default function ObjectivePlayer({ test, module, drill = false }: { test:
             {!drill && <div><b>{band}</b><span>Estimated band</span></div>}
             <div><b>{correct}/{questions.length}</b><span>Correct</span></div>
           </div>
+          {[
+            ...test.sections.map((s, i) => ({ name: `${module === "reading" ? "Passage" : "Part"} ${i + 1}`, qs: s.groups.flatMap((g) => g.questions) })),
+            ...Object.entries(TYPE_NAMES).map(([type, name]) => ({ name, qs: test.sections.flatMap((s) => s.groups.filter((g) => g.type === type).flatMap((g) => g.questions)) })),
+          ]
+            .filter((row) => row.qs.length)
+            .map((row) => (
+              <div key={row.name} className="breakdown">
+                <span>{row.name}</span>
+                <progress value={row.qs.filter((q) => isCorrect(q, answers[q.n])).length} max={row.qs.length} />
+                <span>{row.qs.filter((q) => isCorrect(q, answers[q.n])).length}/{row.qs.length}</span>
+              </div>
+            ))}
           {!drill && !review && <button className="btn" onClick={explain} disabled={busy}>{busy ? "Claude is reviewing…" : "Get Claude's review of my mistakes"}</button>}
           {error && <p className="error">{error}</p>}
           {review && (
@@ -85,7 +99,7 @@ export default function ObjectivePlayer({ test, module, drill = false }: { test:
               <ul>{review.studyPlan.map((s, i) => <li key={i}>{s}</li>)}</ul>
             </div>
           )}
-          <p><Link href={drill ? "/drills" : `/${module}`}>Back to tests</Link></p>
+          <p><Link href={drill ? "/drills" : `/sets/${test.id}`}>{drill ? "Back to drills" : "See full test result"}</Link></p>
         </div>
       )}
 

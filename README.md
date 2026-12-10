@@ -1,11 +1,11 @@
-# IELTS Practice
+# My IELTS
 
 A web app for practising IELTS Listening, Reading, Writing and Speaking, with feedback from Claude.
 
 All test content is original. It is not affiliated with IELTS, Cambridge, the British Council or IDP, and contains no material from Cambridge IELTS books. Only add content that you wrote or have permission to publish.
 
 ## Features
-- Test library with module filters, search and "Continue"
+- Books of four tests each, with module filters, search, "Continue" and a band report per test
 - Reading: 3 passages, 40 questions, 60 minute timer, question palette, instant score and estimated band
 - Listening: 4 parts, 40 questions, play-once audio (browser voices), transcript after submitting
 - Writing: Task 1 with chart and Task 2, word count, autosaved drafts, Claude marking with corrections and model answers

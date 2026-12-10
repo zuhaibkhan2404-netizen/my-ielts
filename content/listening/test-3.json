@@ -1,0 +1,498 @@
+{
+ "title": "Listening Test 3",
+ "topic": "Gym membership · town library · history of paper",
+ "minutes": 30,
+ "sections": [
+  {
+   "title": "Part 1: Joining a gym",
+   "text": "Narrator: You will hear a man asking about membership at a fitness centre.\nStaff: Welcome to Ironwood Fitness. Are you thinking of joining?\nCustomer: Yes, I'd like some details.\nStaff: Sure. Can I have your name?\nCustomer: Faraz Memon. That's M, E, M, O, N.\nStaff: And your age, for the form?\nCustomer: I'm 27.\nStaff: What do you hope to achieve?\nCustomer: Mainly I want to improve my stamina. I get tired climbing stairs.\nStaff: We can help with that. Standard membership is 6500 rupees a month, and there's a joining fee of 2000.\nCustomer: Is there anything cheaper?\nStaff: There's an off peak plan at 4500, but you can only come before 4 in the afternoon.\nCustomer: I work in the day, so I'll need standard.\nStaff: Right. That includes the gym, the changing rooms and two classes a week.\nCustomer: Which classes are there?\nStaff: Cycling, boxing and yoga. Most beginners start with cycling.\nCustomer: I'd rather try boxing.\nStaff: Boxing it is. Is there any injury we should know about?\nCustomer: I hurt my knee last year playing cricket.\nStaff: Then our trainer should see you first. His name is Rehan.\nCustomer: When is he available?\nStaff: Tuesday evening at 7.\nCustomer: Perfect. What should I bring?\nStaff: Indoor shoes and a towel. We sell water, but you're welcome to bring a bottle.",
+   "groups": [
+    {
+     "type": "gap",
+     "instructions": "Complete the notes. Write ONE WORD AND/OR A NUMBER.",
+     "questions": [
+      {
+       "n": 1,
+       "text": "Surname: ______",
+       "answer": [
+        "Memon"
+       ]
+      },
+      {
+       "n": 2,
+       "text": "Age: ______",
+       "answer": [
+        "27"
+       ]
+      },
+      {
+       "n": 3,
+       "text": "Goal: improve ______",
+       "answer": [
+        "stamina"
+       ]
+      },
+      {
+       "n": 4,
+       "text": "Standard monthly fee: ______ rupees",
+       "answer": [
+        "6500",
+        "6,500"
+       ]
+      },
+      {
+       "n": 5,
+       "text": "Joining fee: ______ rupees",
+       "answer": [
+        "2000",
+        "2,000"
+       ]
+      },
+      {
+       "n": 6,
+       "text": "Preferred class: ______",
+       "answer": [
+        "boxing"
+       ]
+      },
+      {
+       "n": 7,
+       "text": "Injury: ______",
+       "answer": [
+        "knee"
+       ]
+      },
+      {
+       "n": 8,
+       "text": "Trainer's name: ______",
+       "answer": [
+        "Rehan"
+       ]
+      },
+      {
+       "n": 9,
+       "text": "Appointment day: ______ evening",
+       "answer": [
+        "Tuesday"
+       ]
+      },
+      {
+       "n": 10,
+       "text": "Bring indoor shoes and a ______",
+       "answer": [
+        "towel"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 2: Changes at a town library",
+   "text": "Narrator: You will hear a librarian describing changes to a public library.\nLibrarian: Thank you for coming. The library will close for repairs in June, and the main reason is not the paint or the furniture. The roof has been leaking, and some shelves had to be emptied.\nLibrarian: While we're shut, you can borrow books from a van that will park outside the post office. Books already on loan may be kept until we reopen, with no fines.\nLibrarian: When we return, opening hours will be longer on Saturdays. We had considered Sundays, but staffing made that impossible. The most requested improvement in our survey was more places to sit and study, ahead of computers and a cafe.\nLibrarian: Children's story time will now happen weekly instead of monthly.\nLibrarian: Here is the new layout. Newspapers will be by the entrance. The children's section moves to the garden side, where it's brighter. The study room will be upstairs. Computers will go into the old storeroom. And local history will have its own cabinet beside the front desk.",
+   "groups": [
+    {
+     "type": "mcq",
+     "instructions": "Choose the correct letter.",
+     "questions": [
+      {
+       "n": 11,
+       "text": "The main reason for closing is",
+       "answer": "C",
+       "options": [
+        {
+         "key": "A",
+         "text": "repainting."
+        },
+        {
+         "key": "B",
+         "text": "new furniture."
+        },
+        {
+         "key": "C",
+         "text": "a leaking roof."
+        }
+       ]
+      },
+      {
+       "n": 12,
+       "text": "During the closure, books can be borrowed from",
+       "answer": "A",
+       "options": [
+        {
+         "key": "A",
+         "text": "a van."
+        },
+        {
+         "key": "B",
+         "text": "the post office counter."
+        },
+        {
+         "key": "C",
+         "text": "a school."
+        }
+       ]
+      },
+      {
+       "n": 13,
+       "text": "Opening hours will be extended on",
+       "answer": "B",
+       "options": [
+        {
+         "key": "A",
+         "text": "Fridays."
+        },
+        {
+         "key": "B",
+         "text": "Saturdays."
+        },
+        {
+         "key": "C",
+         "text": "Sundays."
+        }
+       ]
+      },
+      {
+       "n": 14,
+       "text": "The most requested improvement was",
+       "answer": "C",
+       "options": [
+        {
+         "key": "A",
+         "text": "a cafe."
+        },
+        {
+         "key": "B",
+         "text": "more computers."
+        },
+        {
+         "key": "C",
+         "text": "more study seating."
+        }
+       ]
+      },
+      {
+       "n": 15,
+       "text": "Story time will take place",
+       "answer": "A",
+       "options": [
+        {
+         "key": "A",
+         "text": "every week."
+        },
+        {
+         "key": "B",
+         "text": "every month."
+        },
+        {
+         "key": "C",
+         "text": "every day."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "matching",
+     "instructions": "Where will each thing be? Choose A to F.",
+     "questions": [
+      {
+       "n": 16,
+       "text": "newspapers",
+       "answer": "C"
+      },
+      {
+       "n": 17,
+       "text": "children's section",
+       "answer": "E"
+      },
+      {
+       "n": 18,
+       "text": "study room",
+       "answer": "A"
+      },
+      {
+       "n": 19,
+       "text": "computers",
+       "answer": "F"
+      },
+      {
+       "n": 20,
+       "text": "local history",
+       "answer": "B"
+      }
+     ],
+     "options": [
+      {
+       "key": "A",
+       "text": "upstairs"
+      },
+      {
+       "key": "B",
+       "text": "next to the front desk"
+      },
+      {
+       "key": "C",
+       "text": "by the entrance"
+      },
+      {
+       "key": "D",
+       "text": "in the basement"
+      },
+      {
+       "key": "E",
+       "text": "on the garden side"
+      },
+      {
+       "key": "F",
+       "text": "in the former storeroom"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 3: Discussing a field trip report",
+   "text": "Narrator: You will hear two students, Zara and Hamza, discussing a report on a visit to a wind farm.\nZara: Have you started the report on the wind farm?\nHamza: Just the outline. What struck you most on the visit?\nZara: The noise, or rather the lack of it. I expected it to be loud.\nHamza: For me it was the size of the blades. Photos don't prepare you.\nZara: The engineer said the biggest difficulty was not wind but getting parts up those narrow roads.\nHamza: Yes, that surprised me. Should we make transport our main focus?\nZara: The tutor wants us to focus on maintenance, so we'd better do that.\nHamza: Fine. How long is the report?\nZara: Two thousand words.\nHamza: And we need at least five sources.\nZara: I found a government report, but it's very general. The conference paper on gearbox failure is much more useful.\nHamza: Let's use that. What about the interview with the engineer?\nZara: We can quote him, but we have to ask him first.\nHamza: I'll email him. Who draws the diagram of the turbine?\nZara: You're better at drawing. I'll do the calculations.\nHamza: Deal. We should compare actual output with the maximum capacity.\nZara: He said it averaged about thirty percent.\nHamza: Let's check that against the monthly data.\nZara: When shall we meet again? Monday?\nHamza: I've got a lab. Wednesday, in the library.",
+   "groups": [
+    {
+     "type": "mcq",
+     "instructions": "Choose the correct letter.",
+     "questions": [
+      {
+       "n": 21,
+       "text": "What surprised Zara most?",
+       "answer": "B",
+       "options": [
+        {
+         "key": "A",
+         "text": "the size of the blades"
+        },
+        {
+         "key": "B",
+         "text": "how quiet it was"
+        },
+        {
+         "key": "C",
+         "text": "the height of the towers"
+        }
+       ]
+      },
+      {
+       "n": 22,
+       "text": "According to the engineer, the biggest difficulty was",
+       "answer": "C",
+       "options": [
+        {
+         "key": "A",
+         "text": "unreliable wind."
+        },
+        {
+         "key": "B",
+         "text": "finding staff."
+        },
+        {
+         "key": "C",
+         "text": "moving parts along narrow roads."
+        }
+       ]
+      },
+      {
+       "n": 23,
+       "text": "The report will focus mainly on",
+       "answer": "A",
+       "options": [
+        {
+         "key": "A",
+         "text": "maintenance."
+        },
+        {
+         "key": "B",
+         "text": "transport."
+        },
+        {
+         "key": "C",
+         "text": "noise."
+        }
+       ]
+      },
+      {
+       "n": 24,
+       "text": "The report must be",
+       "answer": "B",
+       "options": [
+        {
+         "key": "A",
+         "text": "1500 words."
+        },
+        {
+         "key": "B",
+         "text": "2000 words."
+        },
+        {
+         "key": "C",
+         "text": "3000 words."
+        }
+       ]
+      },
+      {
+       "n": 25,
+       "text": "Which source do they find most useful?",
+       "answer": "C",
+       "options": [
+        {
+         "key": "A",
+         "text": "a government report"
+        },
+        {
+         "key": "B",
+         "text": "a newspaper article"
+        },
+        {
+         "key": "C",
+         "text": "a conference paper"
+        }
+       ]
+      },
+      {
+       "n": 26,
+       "text": "Who will draw the diagram?",
+       "answer": "A",
+       "options": [
+        {
+         "key": "A",
+         "text": "Hamza"
+        },
+        {
+         "key": "B",
+         "text": "Zara"
+        },
+        {
+         "key": "C",
+         "text": "the engineer"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "gap",
+     "instructions": "Complete the notes. Write ONE WORD AND/OR A NUMBER.",
+     "questions": [
+      {
+       "n": 27,
+       "text": "Hamza will ______ the engineer.",
+       "answer": [
+        "email"
+       ]
+      },
+      {
+       "n": 28,
+       "text": "Zara will do the ______.",
+       "answer": [
+        "calculations"
+       ]
+      },
+      {
+       "n": 29,
+       "text": "Average output was about ______ percent of capacity.",
+       "answer": [
+        "thirty",
+        "30"
+       ]
+      },
+      {
+       "n": 30,
+       "text": "Next meeting: ______",
+       "answer": [
+        "Wednesday"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Part 4: Lecture on the history of paper",
+   "text": "Narrator: You will hear part of a lecture on the history of paper.\nLecturer: We tend to take paper for granted. The method of making it from plant fibres is traditionally credited to Cai Lun, an official in China, around the year 105, although fragments of earlier paper have been found.\nLecturer: Early makers used bark, old rags and fishing nets. These were soaked, beaten into a pulp and spread on a screen to dry. Compared with silk, paper was cheap, and compared with bamboo strips, it was light.\nLecturer: The craft travelled west slowly. Samarkand became a famous centre, and Baghdad had paper mills by the end of the eighth century. This supported libraries, government records and a lively trade in books. Europe came to papermaking later, through Spain and Italy, where water power was used to drive the hammers.\nLecturer: For centuries the main raw material in Europe was linen rags, and they were often in short supply. In the nineteenth century, makers turned to wood. This made paper plentiful and inexpensive, which helped newspapers and schoolbooks to spread. It had a drawback: much of that paper contained acid and has since turned yellow and brittle.\nLecturer: Today we hear that offices will be paperless. Consumption of printing paper has indeed fallen in many places, but packaging has grown, partly because of online shopping. Recycling helps, although fibres become shorter each time and cannot be reused forever.",
+   "groups": [
+    {
+     "type": "gap",
+     "instructions": "Complete the notes. Write ONE WORD AND/OR A NUMBER.",
+     "questions": [
+      {
+       "n": 31,
+       "text": "Paper is traditionally credited to ______ Lun.",
+       "answer": [
+        "Cai"
+       ]
+      },
+      {
+       "n": 32,
+       "text": "Materials included bark, rags and fishing ______.",
+       "answer": [
+        "nets"
+       ]
+      },
+      {
+       "n": 33,
+       "text": "The material was beaten into a ______.",
+       "answer": [
+        "pulp"
+       ]
+      },
+      {
+       "n": 34,
+       "text": "Compared with silk, paper was ______.",
+       "answer": [
+        "cheap"
+       ]
+      },
+      {
+       "n": 35,
+       "text": "______ had paper mills by the late eighth century.",
+       "answer": [
+        "Baghdad"
+       ]
+      },
+      {
+       "n": 36,
+       "text": "In Europe, ______ power drove the hammers.",
+       "answer": [
+        "water"
+       ]
+      },
+      {
+       "n": 37,
+       "text": "The main European material was ______ rags.",
+       "answer": [
+        "linen"
+       ]
+      },
+      {
+       "n": 38,
+       "text": "Wood paper often contained ______.",
+       "answer": [
+        "acid"
+       ]
+      },
+      {
+       "n": 39,
+       "text": "Use of ______ has grown with online shopping.",
+       "answer": [
+        "packaging"
+       ]
+      },
+      {
+       "n": 40,
+       "text": "Recycled fibres become ______ each time.",
+       "answer": [
+        "shorter"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
