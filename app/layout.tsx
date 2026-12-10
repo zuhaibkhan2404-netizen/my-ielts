@@ -12,10 +12,10 @@ export default async function Layout({ children }: { children: React.ReactNode }
   const user = await currentUser();
   return (
     <html lang="en">
-      <body className={user ? "app" : ""}>
+      <body className="app">
         <header>
           <Link href="/" className="logo">My IELTS</Link>
-          {user && <Nav name={user.name} admin={user.role === "admin"} />}
+          <Nav admin={user.role === "admin"} />
         </header>
         <div className="content">
           <main>{children}</main>

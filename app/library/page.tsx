@@ -1,9 +1,9 @@
 import Library, { BookInfo } from "@/components/Library";
-import { requireUser } from "@/lib/auth";
+import { currentUser } from "@/lib/auth";
 import { history, publishedModules } from "@/lib/data";
 
 export default async function Page() {
-  const user = await requireUser();
+  const user = await currentUser();
   const [modules, attempts] = await Promise.all([publishedModules(), history(user.id)]);
   const books: BookInfo[] = [];
   for (const m of modules) {

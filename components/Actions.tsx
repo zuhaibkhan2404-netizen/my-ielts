@@ -40,30 +40,24 @@ export function StartButton({ moduleId, label }: { moduleId: number; label: stri
   );
 }
 
-export function LoginForm({ needsCode }: { needsCode: boolean }) {
-  const [mode, setMode] = useState<"login" | "register">("login");
+export function LoginForm() {
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
   async function submit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
     setBusy(true); setError("");
     try {
-      await api("/api/auth", { action: mode, ...Object.fromEntries(new FormData(e.currentTarget)) });
-      location.assign("/");
+      await api("/api/auth", { action: "login", ...Object.fromEntries(new FormData(e.currentTarget)) });
+      location.assign("/admin");
     } catch (err) { setError((err as Error).message); setBusy(false); }
   }
   return (
     <form className="card intro form" onSubmit={submit}>
-      <h1>{mode === "login" ? "Sign in" : "Create your account"}</h1>
-      {mode === "register" && <label>Name<input name="name" required maxLength={80} /></label>}
+      <h1>Administrator sign in</h1>
       <label>Email<input name="email" type="email" required /></label>
-      <label>Password<input name="password" type="password" required minLength={mode === "register" ? 8 : 1} /></label>
-      {mode === "register" && needsCode && <label>Sign-up code<input name="code" required /></label>}
+      <label>Password<input name="password" type="password" required /></label>
       {error && <p className="error">{error}</p>}
-      <button className="btn" disabled={busy}>{mode === "login" ? "Sign in" : "Create account"}</button>
-      <button type="button" className="link" onClick={() => { setMode(mode === "login" ? "register" : "login"); setError(""); }}>
-        {mode === "login" ? "New here? Create an account" : "Already have an account? Sign in"}
-      </button>
+      <button className="btn" disabled={busy}>Sign in</button>
     </form>
   );
 }

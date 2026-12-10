@@ -1,9 +1,7 @@
 import Link from "next/link";
-import { requireUser } from "@/lib/auth";
 import { QTYPES } from "@/lib/types";
 
 export default async function Page() {
-  await requireUser();
   return (
     <>
       <h1>Drills by question type</h1>

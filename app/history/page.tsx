@@ -1,11 +1,11 @@
 import Link from "next/link";
 import ProgressChart from "@/components/ProgressChart";
-import { requireUser } from "@/lib/auth";
+import { currentUser } from "@/lib/auth";
 import { history } from "@/lib/data";
 import { cap, MODULES } from "@/lib/types";
 
 export default async function Page({ searchParams }: { searchParams: Promise<{ module?: string }> }) {
-  const user = await requireUser();
+  const user = await currentUser();
   const filter = (await searchParams).module;
   const all = await history(user.id);
   const shown = all.filter((a) => !filter || a.module === filter);

@@ -2,7 +2,7 @@ import { z } from "zod";
 import { HttpError, route } from "@/lib/api";
 import { reviewMistakes, sampleAnswer } from "@/lib/ai";
 import { attemptFor } from "@/lib/data";
-import { allow, q, setting } from "@/lib/db";
+import { allowAi, q } from "@/lib/db";
 
 export const maxDuration = 300;
 
@@ -14,7 +14,7 @@ export const POST = route(async (req, user, { id }) => {
   if (a.status !== "completed" || !result) throw new HttpError(409, "Submit the test first.");
   if (kind === "review" ? !result.rows : !result.tasks) throw new HttpError(400, "Not available for this module.");
   if (kind === "review" ? result.review : result.tasks![task - 1].sample) return; // already saved
-  if (!(await allow(`ai:${user.id}`, await setting("dailyAiLimit", 10), 24))) throw new HttpError(429, "You have reached today's limit for AI feedback.");
+  if (!(await allowAi(user.id))) throw new HttpError(429, "You have reached today's limit for AI feedback.");
 
   if (kind === "review") result.review = await reviewMistakes(a.content, result.rows!);
   else {

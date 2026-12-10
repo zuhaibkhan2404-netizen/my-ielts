@@ -28,19 +28,19 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ s
       <div className="card scroll">
         {!students.length ? <p className="muted">No students yet.</p> : (
           <table>
-            <thead><tr><th>Name</th><th>Email</th><th>Completed</th><th>Average band</th><th></th></tr></thead>
-            <tbody>{students.map((s) => <tr key={s.id}><td>{s.name}</td><td>{s.email}</td><td>{s.done}</td><td>{s.band == null ? "–" : Number(s.band).toFixed(1)}</td><td><a href={`/admin?student=${s.id}#student`}>View results</a></td></tr>)}</tbody>
+            <thead><tr><th>Visitor</th><th>Completed</th><th>Average band</th><th></th></tr></thead>
+            <tbody>{students.map((s) => <tr key={s.id}><td>Guest #{s.id}</td><td>{s.done}</td><td>{s.band == null ? "–" : Number(s.band).toFixed(1)}</td><td><a href={`/admin?student=${s.id}#student`}>View results</a></td></tr>)}</tbody>
           </table>
         )}
       </div>
       {student > 0 && (
         <div className="card" id="student">
-          <h2>Results: {students.find((s) => s.id === student)?.name}</h2>
+          <h2>Results: Guest #{student}</h2>
           {!attempts.length && <p className="muted">No attempts.</p>}
           {attempts.map((a) => <Link key={a.id} href={`/attempt/${a.id}`} className="row"><b>{a.module}</b><span className="muted">{a.book_title} · Test {a.test_number}</span><span>{a.status === "completed" ? `Band ${a.band}` : a.status} →</span></Link>)}
         </div>
       )}
-      <Settings model={await setting("model", "")} dailyAiLimit={await setting("dailyAiLimit", 10)} tables={await setting("bandTables", DEFAULT_TABLES)}
+      <Settings model={await setting("model", "")} dailyAiLimit={await setting("dailyAiLimit", 10)} dailyAiTotal={await setting("dailyAiTotal", 50)} tables={await setting("bandTables", DEFAULT_TABLES)}
         keys={{ claude: !!process.env.ANTHROPIC_API_KEY, azure: pronunciationEnabled() }} />
     </>
   );

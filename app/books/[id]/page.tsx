@@ -1,13 +1,13 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { StartButton } from "@/components/Actions";
-import { requireUser } from "@/lib/auth";
+import { currentUser } from "@/lib/auth";
 import { history, publishedModules } from "@/lib/data";
 import { overallBand } from "@/lib/score";
 import { cap, MODULES } from "@/lib/types";
 
 export default async function Page({ params }: { params: Promise<{ id: string }> }) {
-  const user = await requireUser();
+  const user = await currentUser();
   const id = Number((await params).id);
   const [all, attempts] = await Promise.all([publishedModules(), history(user.id)]);
   const modules = all.filter((m) => m.book_id === id);

@@ -1,18 +1,18 @@
 import Link from "next/link";
 import ProgressChart from "@/components/ProgressChart";
 import { StartButton } from "@/components/Actions";
-import { requireUser } from "@/lib/auth";
+import { currentUser } from "@/lib/auth";
 import { history, publishedModules, stats } from "@/lib/data";
 import { cap, MODULES } from "@/lib/types";
 
 export default async function Dashboard() {
-  const user = await requireUser();
+  const user = await currentUser();
   const [attempts, modules] = await Promise.all([history(user.id), publishedModules()]);
   const s = stats(attempts, modules);
   const open = attempts.find((a) => a.status === "in_progress");
   return (
     <>
-      <h1>Welcome, {user.name}</h1>
+      <h1>Your dashboard</h1>
       <div className="stats">
         <div className="card stat main"><b>{s.overall ?? "–"}</b><span>Overall estimated band</span>{s.overall === null && <small>Pending: needs all four modules</small>}</div>
         {MODULES.map((m, i) => <div key={m} className="card stat"><b>{s.averages[i] ?? "–"}</b><span>{cap(m)} average</span></div>)}

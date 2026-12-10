@@ -16,7 +16,7 @@ const Body = z.discriminatedUnion("action", [
   z.object({ action: z.literal("saveModule"), testId: int, module: z.enum(MODULES), content: z.unknown(), publish: z.boolean(), licensed: z.boolean() }),
   z.object({ action: z.literal("deleteModule"), id: int }),
   z.object({
-    action: z.literal("settings"), model: z.string().max(80), dailyAiLimit: int.min(0).max(1000),
+    action: z.literal("settings"), model: z.string().max(80), dailyAiLimit: int.min(0).max(1000), dailyAiTotal: int.min(0).max(100000),
     bandTables: z.object({ listening: z.array(z.tuple([z.number(), z.number()])).min(1), reading: z.array(z.tuple([z.number(), z.number()])).min(1) }),
   }),
 ]);
@@ -50,7 +50,7 @@ export const POST = route(async (req) => {
       return { id: row.id, warnings: problems };
     }
     case "settings":
-      for (const [key, value] of Object.entries({ model: b.model.trim(), dailyAiLimit: b.dailyAiLimit, bandTables: b.bandTables }))
+      for (const [key, value] of Object.entries({ model: b.model.trim(), dailyAiLimit: b.dailyAiLimit, dailyAiTotal: b.dailyAiTotal, bandTables: b.bandTables }))
         await q("insert into settings (key, value) values ($1,$2) on conflict (key) do update set value = excluded.value", [key, JSON.stringify(value)]);
   }
 }, { admin: true });

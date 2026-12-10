@@ -3,7 +3,7 @@ import { HttpError, route } from "@/lib/api";
 import { gradeSpeaking, gradeWriting, words } from "@/lib/ai";
 import { AnswersSchema } from "@/lib/answers";
 import { attemptFor } from "@/lib/data";
-import { allow, one, q, setting } from "@/lib/db";
+import { allowAi, one, q, setting } from "@/lib/db";
 import { assessPronunciation } from "@/lib/pronunciation";
 import { bandFor, DEFAULT_TABLES, mark, mean, roundBand } from "@/lib/score";
 import type { Answers, Content, Result, Turn } from "@/lib/types";
@@ -40,7 +40,7 @@ export const POST = route(async (req, user, { id }) => {
 
     if (a.module === "writing" ? words(answers.task1) < 20 || words(answers.task2) < 20 : !answers.turns?.some((t) => words(t.answer) >= 3))
       throw new HttpError(400, a.module === "writing" ? "Write at least 20 words for each task." : "Record or type at least one answer.");
-    if (!(await allow(`ai:${user.id}`, await setting("dailyAiLimit", 10), 24))) throw new HttpError(429, "You have reached today's limit for AI marking.");
+    if (!(await allowAi(user.id))) throw new HttpError(429, "You have reached today's limit for AI marking.");
 
     if (a.module === "writing") {
       const tasks = await gradeWriting(content, [answers.task1!, answers.task2!]);

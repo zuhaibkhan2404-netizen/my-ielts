@@ -105,3 +105,8 @@ export async function allow(key: string, max: number, hours: number) {
   await q("insert into usage (key) values ($1)", [key]);
   return true;
 }
+
+/** Per-visitor and whole-site daily caps on paid Claude calls. */
+export async function allowAi(userId: number) {
+  return (await allow(`ai:${userId}`, await setting("dailyAiLimit", 10), 24)) && allow("ai:all", await setting("dailyAiTotal", 50), 24);
+}

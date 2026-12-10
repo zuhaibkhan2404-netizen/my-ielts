@@ -6,14 +6,14 @@ import ObjectivePlayer from "@/components/ObjectivePlayer";
 import Report from "@/components/Report";
 import SpeakingPlayer from "@/components/SpeakingPlayer";
 import WritingPlayer from "@/components/WritingPlayer";
-import { requireUser } from "@/lib/auth";
+import { currentUser } from "@/lib/auth";
 import { attemptFor } from "@/lib/data";
 import { pronunciationEnabled } from "@/lib/pronunciation";
 import { publicContent } from "@/lib/score";
 import { cap } from "@/lib/types";
 
 export default async function Page({ params }: { params: Promise<{ id: string }> }) {
-  const user = await requireUser();
+  const user = await currentUser();
   const a = await attemptFor((await params).id, user).catch(() => notFound());
   const own = a.user_id === user.id;
   const heading = `${a.book_title} · Test ${a.test_number} · ${cap(a.module)}`;
