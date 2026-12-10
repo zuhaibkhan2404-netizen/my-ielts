@@ -1,2 +1,5 @@
-/** The API route reads test files at runtime, so ship them with the serverless function. */
-export default { outputFileTracingIncludes: { "/api/evaluate": ["./content/**/*"] } };
+export default {
+  serverExternalPackages: ["@electric-sql/pglite", "pg"],
+  // The first request seeds the database from content/, so ship those files with the server functions.
+  outputFileTracingIncludes: { "/**": ["./content/**/*"] },
+};

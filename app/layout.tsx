@@ -1,26 +1,25 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Nav from "@/components/Nav";
+import { currentUser } from "@/lib/auth";
 import "./globals.css";
 
-export const metadata: Metadata = { title: "My IELTS", description: "IELTS-style practice tests with AI feedback" };
+export const dynamic = "force-dynamic";
+export const metadata: Metadata = { title: "My IELTS", description: "IELTS practice and mock tests with AI feedback" };
 export const viewport = { width: "device-width", initialScale: 1 };
 
-export default function Layout({ children }: { children: React.ReactNode }) {
+export default async function Layout({ children }: { children: React.ReactNode }) {
+  const user = await currentUser();
   return (
     <html lang="en">
-      <body>
+      <body className={user ? "app" : ""}>
         <header>
           <Link href="/" className="logo">My IELTS</Link>
-          <nav>
-            <Link href="/">Books</Link>
-            {["listening", "reading", "writing", "speaking", "drills", "progress"].map((p) => (
-              <Link key={p} href={`/${p}`}>{p === "progress" ? "Results" : p[0].toUpperCase() + p.slice(1)}</Link>
-            ))}
-          </nav>
+          {user && <Nav name={user.name} admin={user.role === "admin"} />}
         </header>
         <div className="content">
-        <main>{children}</main>
-        <footer>Original IELTS-style practice material. Not affiliated with or endorsed by IELTS, Cambridge, the British Council or IDP. Scores are estimates.</footer>
+          <main>{children}</main>
+          <footer>Not affiliated with or endorsed by IELTS, Cambridge, the British Council or IDP. Band scores are estimates.</footer>
         </div>
       </body>
     </html>

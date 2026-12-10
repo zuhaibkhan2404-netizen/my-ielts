@@ -1,39 +1,41 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
-import type { Attempt } from "./types";
 
-const KEY = "ielts.history";
-
-export function readHistory(): Attempt[] {
-  try { return JSON.parse(localStorage.getItem(KEY) || "[]"); } catch { return []; }
-}
-export function saveAttempt(a: Omit<Attempt, "at">) {
-  try {
-    localStorage.setItem(KEY, JSON.stringify([{ ...a, at: new Date().toISOString() }, ...readHistory()].slice(0, 200)));
-  } catch {}
-}
-
-export async function evaluate<T>(body: object): Promise<T> {
-  let code = "";
-  try { code = localStorage.getItem("ielts.code") || ""; } catch {}
-  const res = await fetch("/api/evaluate", {
-    method: "POST",
-    headers: { "content-type": "application/json", "x-access-code": code },
-    body: JSON.stringify(body),
-  });
-  if (res.status === 401) {
-    const entered = window.prompt("Enter the access code for AI feedback");
-    if (entered) {
-      try { localStorage.setItem("ielts.code", entered); } catch {}
-      return evaluate(body);
-    }
-  }
+export async function api<T = any>(url: string, body?: unknown, method = "POST"): Promise<T> {
+  const res = await fetch(url, { method, headers: { "content-type": "application/json" }, body: JSON.stringify(body ?? {}) });
   const data = await res.json().catch(() => ({}));
-  if (!res.ok) throw new Error(data.error || "AI feedback failed. Please try again.");
+  if (!res.ok) throw new Error(data.error || "Request failed. Check your connection and retry.");
   return data as T;
 }
 
-/** Countdown that starts when `running` is true and calls onEnd once at zero. */
+const CHUNK = 3 * 1024 * 1024;
+export async function upload(blob: Blob, name: string, purpose: "content" | "recording"): Promise<string> {
+  const { id } = await api<{ id: string }>("/api/files", { name, mime: blob.type || "application/octet-stream", purpose });
+  for (let i = 0; i * CHUNK < blob.size; i++) {
+    const res = await fetch(`/api/files/${id}?idx=${i}`, { method: "PUT", body: blob.slice(i * CHUNK, (i + 1) * CHUNK) });
+    if (!res.ok) throw new Error((await res.json().catch(() => ({}))).error || "Upload failed.");
+  }
+  return id;
+}
+
+/** Saves `value` shortly after it changes while `active`. */
+export function useAutosave(attemptId: number, value: unknown, active: boolean) {
+  const [state, setState] = useState("Saved");
+  const first = useRef(true);
+  const json = JSON.stringify(value);
+  useEffect(() => {
+    if (first.current) { first.current = false; return; }
+    if (!active) return;
+    setState("Saving…");
+    const t = setTimeout(() => {
+      api(`/api/attempts/${attemptId}`, { answers: JSON.parse(json) }, "PATCH").then(() => setState("Saved"), () => setState("Not saved"));
+    }, 800);
+    return () => clearTimeout(t);
+  }, [json, active, attemptId]);
+  return state;
+}
+
+/** Countdown from `seconds` while `running`; calls onEnd once at zero. */
 export function useCountdown(seconds: number, running: boolean, onEnd?: () => void) {
   const [left, setLeft] = useState(seconds);
   const end = useRef(onEnd);
@@ -42,11 +44,12 @@ export function useCountdown(seconds: number, running: boolean, onEnd?: () => vo
   useEffect(() => {
     if (!running) return;
     const stopAt = Date.now() + seconds * 1000;
-    const id = setInterval(() => {
+    const tick = () => {
       const s = Math.max(0, Math.round((stopAt - Date.now()) / 1000));
       setLeft(s);
       if (s === 0) { clearInterval(id); end.current?.(); }
-    }, 250);
+    };
+    const id = setInterval(tick, 250);
     return () => clearInterval(id);
   }, [running, seconds]);
   return { left, label: `${Math.floor(left / 60)}:${String(left % 60).padStart(2, "0")}` };

@@ -1,29 +1,29 @@
 # My IELTS
 
-A web app for practising IELTS Listening, Reading, Writing and Speaking, with feedback from Claude.
+IELTS practice and mock tests: Listening, Reading, Academic Writing and Speaking, with accounts, saved results and Claude feedback.
 
-All test content is original. It is not affiliated with IELTS, Cambridge, the British Council or IDP, and contains no material from Cambridge IELTS books. Only add content that you wrote or have permission to publish.
+The included tests are original. The site is not affiliated with IELTS, Cambridge, the British Council or IDP. "Cambridge IELTS 1-10" exist only as empty, hidden slots: add content to them only if you have a licence to publish it.
 
-## Features
-- Books of four tests each, with module filters, search, "Continue" and a band report per test
-- Reading: 3 passages, 40 questions, 60 minute timer, question palette, instant score and estimated band
-- Listening: 4 parts, 40 questions, play-once audio (browser voices), transcript after submitting
-- Writing: Task 1 with chart and Task 2, word count, autosaved drafts, Claude marking with corrections and model answers
-- Speaking: Parts 1-3, 1 minute preparation, recording, live transcript, Claude marking (pronunciation is not scored)
-- Drills by question type, and progress history (stored in the browser)
-
-## Run
+## Run locally
     npm install
-    cp .env.example .env.local   # add ANTHROPIC_API_KEY
+    cp .env.example .env.local    # set ANTHROPIC_API_KEY, ADMIN_EMAIL, ADMIN_PASSWORD
     npm run dev
+Without DATABASE_URL the app uses a built-in Postgres stored in `.data/`.
 
-Open http://localhost:3000. Speaking needs Chrome or Edge and a microphone.
+## Deploy on Vercel
+1. Add a Postgres database (Storage tab, for example Neon). Check that `DATABASE_URL` is set.
+2. Add `ANTHROPIC_API_KEY`, `ADMIN_EMAIL`, `ADMIN_PASSWORD`, `SIGNUP_CODE`.
+3. Deploy. Tables and the original tests are created on the first visit.
 
-## Deploy (Vercel)
-Import the repository and add `ANTHROPIC_API_KEY`. Also set `ACCESS_CODE`, otherwise anyone who finds the site can use your API credit.
+## What is stored
+users, sessions, books, tests, modules (questions, options, answer keys as JSON), files (audio, images, PDFs, recordings), attempts (answers, scores, bands, AI reports), settings, usage limits.
 
-## Add more tests
-    npm run generate -- reading 3
-    npm run check
+## Limits to know
+- Claude cannot hear audio. Speaking is marked from the browser transcript on three criteria; pronunciation is scored only if Azure Speech is configured (first 30 seconds of up to four answers, out of 100, not a band).
+- Included listening tests use browser voices. Upload real recordings in Admin for exam-quality audio.
+- Files are stored in the database (up to 120 MB each). For large libraries, move them to object storage.
+- There is no password reset by email.
+- PDFs can be uploaded as files but are not converted into questions automatically.
 
-Files with the same name across `content/*/` (for example `test-3.json`) form one practice set. Listening audio uses browser speech, so quality depends on the device.
+## Add tests
+Use Admin (form editor, JSON import, uploads), or generate original ones: `npm run generate -- reading 1`, then import the file in Admin.
